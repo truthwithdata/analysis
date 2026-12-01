@@ -1,0 +1,4 @@
+group,countries,gdp_min,gdp_max,median_ladder,slope_per_doubling,se,ci_low,ci_high,r2
+poorest third,48,1405.0,10522.0,4.4845,0.399,0.1277,0.142,0.656,0.1751
+middle third,48,10891.0,34195.0,5.9565,0.4526,0.2521,-0.055,0.9601,0.0655
+richest third,48,36153.0,134759.0,6.6635,0.5429,0.143,0.255,0.8308,0.2385
