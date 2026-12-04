@@ -1,0 +1,8 @@
+region,countries,median_gdp,median_ladder,mean_residual
+North America,2,66761.5,6.778,0.021
+Europe & Central Asia,47,41363.0,6.54,0.083
+Latin America & Caribbean,20,17513.0,6.304,0.677
+East Asia & Pacific,16,22846.5,6.057,-0.024
+"Middle East, North Africa, Afghanistan & Pakistan",19,15512.0,5.212,-0.435
+Sub-Saharan Africa,36,3712.5,4.456,-0.174
+South Asia,4,8948.5,4.428,-0.646

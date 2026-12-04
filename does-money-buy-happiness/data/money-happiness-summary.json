@@ -1,0 +1,428 @@
+{
+ "latest_window": "2023-2025",
+ "first_window": "2009-2011",
+ "countries_latest": 144,
+ "countries_whr_latest": 147,
+ "slope_per_doubling": 0.5474525157901473,
+ "slope_ci": [
+  0.47708128806395106,
+  0.6178237435163435
+ ],
+ "r2_log": 0.6248358493307565,
+ "r2_linear_dollars": 0.4623174145967994,
+ "resid_sd": 0.6963647909735343,
+ "intercept": -2.008915244265951,
+ "corr_log": 0.7904655902256312,
+ "quad_coef": 0.007784988290132078,
+ "quad_t": 0.3678427038618673,
+ "rich_cut": 50000,
+ "rich_slope": 0.26555320999025006,
+ "rich_slope_ci": [
+  -0.2520519345815417,
+  0.7831583545620417
+ ],
+ "rich_n": 26,
+ "rich_spread": {
+  "countries": 26,
+  "min": 5.569,
+  "max": 7.764,
+  "lowest": "Hong Kong SAR of China",
+  "highest": "Finland"
+ },
+ "overperformers": [
+  {
+   "country": "Mozambique",
+   "residual": 1.575,
+   "ladder": 5.336,
+   "gdp_pc_ppp": 1488.0
+  },
+  {
+   "country": "Costa Rica",
+   "residual": 1.378,
+   "ladder": 7.439,
+   "gdp_pc_ppp": 27369.0
+  },
+  {
+   "country": "Kosovo",
+   "residual": 1.301,
+   "ladder": 6.91,
+   "gdp_pc_ppp": 15445.0
+  },
+  {
+   "country": "Belize",
+   "residual": 1.263,
+   "ladder": 6.711,
+   "gdp_pc_ppp": 12593.0
+  },
+  {
+   "country": "Nicaragua",
+   "residual": 1.242,
+   "ladder": 6.301,
+   "gdp_pc_ppp": 7695.0
+  },
+  {
+   "country": "El Salvador",
+   "residual": 1.189,
+   "ladder": 6.578,
+   "gdp_pc_ppp": 11697.0
+  },
+  {
+   "country": "Honduras",
+   "residual": 1.159,
+   "ladder": 6.096,
+   "gdp_pc_ppp": 6594.0
+  },
+  {
+   "country": "Finland",
+   "residual": 1.139,
+   "ladder": 7.764,
+   "gdp_pc_ppp": 55896.0
+  },
+  {
+   "country": "Mexico",
+   "residual": 1.087,
+   "ladder": 6.972,
+   "gdp_pc_ppp": 21916.0
+  },
+  {
+   "country": "Guatemala",
+   "residual": 1.081,
+   "ladder": 6.533,
+   "gdp_pc_ppp": 12668.0
+  }
+ ],
+ "underperformers": [
+  {
+   "country": "Afghanistan",
+   "residual": -2.538,
+   "ladder": 1.446,
+   "gdp_pc_ppp": 1974.0
+  },
+  {
+   "country": "Botswana",
+   "residual": -2.276,
+   "ladder": 3.464,
+   "gdp_pc_ppp": 18235.0
+  },
+  {
+   "country": "Egypt",
+   "residual": -1.819,
+   "ladder": 3.862,
+   "gdp_pc_ppp": 16916.0
+  },
+  {
+   "country": "Lebanon",
+   "residual": -1.61,
+   "ladder": 3.723,
+   "gdp_pc_ppp": 10891.0
+  },
+  {
+   "country": "Sri Lanka",
+   "residual": -1.507,
+   "ladder": 4.013,
+   "gdp_pc_ppp": 13800.0
+  },
+  {
+   "country": "Zimbabwe",
+   "residual": -1.421,
+   "ladder": 3.346,
+   "gdp_pc_ppp": 5318.0
+  },
+  {
+   "country": "Eswatini",
+   "residual": -1.389,
+   "ladder": 3.909,
+   "gdp_pc_ppp": 10423.0
+  },
+  {
+   "country": "Hong Kong SAR of China",
+   "residual": -1.192,
+   "ladder": 5.569,
+   "gdp_pc_ppp": 66409.0
+  },
+  {
+   "country": "Sierra Leone",
+   "residual": -1.09,
+   "ladder": 3.251,
+   "gdp_pc_ppp": 3103.0
+  },
+  {
+   "country": "Ukraine",
+   "residual": -0.986,
+   "ladder": 4.658,
+   "gdp_pc_ppp": 16147.0
+  }
+ ],
+ "beyond_ci_share": 0.8541666666666666,
+ "change_countries": 138,
+ "change_slope": 1.0413449197635316,
+ "change_slope_boot_ci": [
+  0.6630680353983298,
+  1.4590016991063604
+ ],
+ "change_r2": 0.25020246662185086,
+ "change_corr": 0.5002024256457084,
+ "change_spearman": 0.48358575624733974,
+ "change_slope_growers_only": 1.0490291481354668,
+ "change_growers_n": 123,
+ "quartiles": [
+  {
+   "growth_quartile": "slowest quarter",
+   "countries": 35,
+   "min_growth_pct": -35.916,
+   "max_growth_pct": 12.031,
+   "median_growth_pct": 1.228,
+   "median_d_ladder": -0.063,
+   "share_happier": 0.429
+  },
+  {
+   "growth_quartile": "second",
+   "countries": 34,
+   "min_growth_pct": 12.278,
+   "max_growth_pct": 26.948,
+   "median_growth_pct": 16.743,
+   "median_d_ladder": 0.084,
+   "share_happier": 0.529
+  },
+  {
+   "growth_quartile": "third",
+   "countries": 34,
+   "min_growth_pct": 26.962,
+   "max_growth_pct": 47.349,
+   "median_growth_pct": 36.949,
+   "median_d_ladder": 0.493,
+   "share_happier": 0.765
+  },
+  {
+   "growth_quartile": "fastest quarter",
+   "countries": 35,
+   "min_growth_pct": 48.3,
+   "max_growth_pct": 128.444,
+   "median_growth_pct": 71.498,
+   "median_d_ladder": 0.965,
+   "share_happier": 0.829
+  }
+ ],
+ "change_share_richer": 0.8913043478260869,
+ "change_share_happier": 0.6376811594202898,
+ "change_richer_but_less_happy": 41,
+ "change_median_gdp_growth": 26.955368856775685,
+ "change_median_d_ladder": 0.2360000000000002,
+ "fe_slope": 0.9752252985880998,
+ "fe_se": 0.2297514121772674,
+ "fe_countries": 154,
+ "fe_obs": 2037,
+ "six_factor_r2": 0.8268322131741175,
+ "gdp_factor_r2": 0.5556981576973202,
+ "factor_countries": 145,
+ "factors": [
+  {
+   "factor": "Social support",
+   "mean_contribution": 1.202,
+   "r2_alone": 0.6591,
+   "shapley_r2": 0.283,
+   "share_of_explained": 0.3423,
+   "corr_with_gdp": 0.6957
+  },
+  {
+   "factor": "GDP per person",
+   "mean_contribution": 1.5394,
+   "r2_alone": 0.5557,
+   "shapley_r2": 0.1853,
+   "share_of_explained": 0.2241,
+   "corr_with_gdp": 1.0
+  },
+  {
+   "factor": "Freedom to make life choices",
+   "mean_contribution": 0.8833,
+   "r2_alone": 0.4072,
+   "shapley_r2": 0.1669,
+   "share_of_explained": 0.2019,
+   "corr_with_gdp": 0.3826
+  },
+  {
+   "factor": "Healthy life expectancy",
+   "mean_contribution": 0.615,
+   "r2_alone": 0.4607,
+   "shapley_r2": 0.1494,
+   "share_of_explained": 0.1807,
+   "corr_with_gdp": 0.6958
+  },
+  {
+   "factor": "Perceived corruption",
+   "mean_contribution": 0.1473,
+   "r2_alone": 0.1565,
+   "shapley_r2": 0.0407,
+   "share_of_explained": 0.0493,
+   "corr_with_gdp": 0.3748
+  },
+  {
+   "factor": "Generosity",
+   "mean_contribution": 0.1067,
+   "r2_alone": 0.0015,
+   "shapley_r2": 0.0015,
+   "share_of_explained": 0.0018,
+   "corr_with_gdp": -0.091
+  }
+ ],
+ "slope_first_year": 0.5321611079274877,
+ "slope_latest_year": 0.5474525157901473,
+ "r2_range": [
+  0.6117919996618137,
+  0.6753245166892602
+ ],
+ "cases": {
+  "IND": {
+   "country": "India",
+   "ladder": 4.536,
+   "gdp": 9430.0,
+   "predicted": 5.219,
+   "residual": -0.683,
+   "rank": 116
+  },
+  "USA": {
+   "country": "United States",
+   "ladder": 6.816,
+   "gdp": 75653.0,
+   "predicted": 6.864,
+   "residual": -0.048,
+   "rank": 23
+  },
+  "GBR": {
+   "country": "United Kingdom",
+   "ladder": 6.694,
+   "gdp": 53609.0,
+   "predicted": 6.592,
+   "residual": 0.102,
+   "rank": 29
+  },
+  "CHN": {
+   "country": "China",
+   "ladder": 6.074,
+   "gdp": 23845.0,
+   "predicted": 5.952,
+   "residual": 0.122,
+   "rank": 65
+  },
+  "CRI": {
+   "country": "Costa Rica",
+   "ladder": 7.439,
+   "gdp": 27369.0,
+   "predicted": 6.061,
+   "residual": 1.378,
+   "rank": 4
+  },
+  "FIN": {
+   "country": "Finland",
+   "ladder": 7.764,
+   "gdp": 55896.0,
+   "predicted": 6.625,
+   "residual": 1.139,
+   "rank": 1
+  },
+  "DNK": {
+   "country": "Denmark",
+   "ladder": 7.539,
+   "gdp": 70901.0,
+   "predicted": 6.812,
+   "residual": 0.727,
+   "rank": 3
+  },
+  "ARE": {
+   "country": "United Arab Emirates",
+   "ladder": 6.821,
+   "gdp": 69970.0,
+   "predicted": 6.802,
+   "residual": 0.019,
+   "rank": 21
+  },
+  "SAU": {
+   "country": "Saudi Arabia",
+   "ladder": 6.817,
+   "gdp": 63573.0,
+   "predicted": 6.726,
+   "residual": 0.091,
+   "rank": 22
+  },
+  "JPN": {
+   "country": "Japan",
+   "ladder": 6.13,
+   "gdp": 47715.0,
+   "predicted": 6.5,
+   "residual": -0.37,
+   "rank": 61
+  },
+  "MEX": {
+   "country": "Mexico",
+   "ladder": 6.972,
+   "gdp": 21916.0,
+   "predicted": 5.885,
+   "residual": 1.087,
+   "rank": 12
+  },
+  "BRA": {
+   "country": "Brazil",
+   "ladder": 6.634,
+   "gdp": 19582.0,
+   "predicted": 5.796,
+   "residual": 0.838,
+   "rank": 32
+  },
+  "NGA": {
+   "country": "Nigeria",
+   "ladder": 4.788,
+   "gdp": 7993.0,
+   "predicted": 5.089,
+   "residual": -0.301,
+   "rank": 106
+  },
+  "PAK": {
+   "country": "Pakistan",
+   "ladder": 4.868,
+   "gdp": 5512.0,
+   "predicted": 4.795,
+   "residual": 0.073,
+   "rank": 104
+  },
+  "HKG": {
+   "country": "Hong Kong SAR of China",
+   "ladder": 5.569,
+   "gdp": 66409.0,
+   "predicted": 6.761,
+   "residual": -1.192,
+   "rank": 90
+  },
+  "BWA": {
+   "country": "Botswana",
+   "ladder": 3.464,
+   "gdp": 18235.0,
+   "predicted": 5.74,
+   "residual": -2.276,
+   "rank": 143
+  },
+  "IRL": {
+   "country": "Ireland",
+   "ladder": 6.928,
+   "gdp": 122458.0,
+   "predicted": 7.244,
+   "residual": -0.316,
+   "rank": 13
+  },
+  "LUX": {
+   "country": "Luxembourg",
+   "ladder": 7.063,
+   "gdp": 128644.0,
+   "predicted": 7.283,
+   "residual": -0.22,
+   "rank": 9
+  },
+  "SGP": {
+   "country": "Singapore",
+   "ladder": 6.585,
+   "gdp": 134759.0,
+   "predicted": 7.32,
+   "residual": -0.735,
+   "rank": 36
+  }
+ }
+}

@@ -1,0 +1,5 @@
+growth_quartile,countries,min_growth_pct,max_growth_pct,median_growth_pct,median_d_ladder,share_happier
+slowest quarter,35,-35.9164,12.0307,1.2285,-0.063,0.4286
+second,34,12.2783,26.9485,16.7426,0.084,0.5294
+third,34,26.9623,47.3491,36.9493,0.493,0.7647
+fastest quarter,35,48.3005,128.4441,71.4984,0.965,0.8286

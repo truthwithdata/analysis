@@ -1,0 +1,169 @@
+country,iso3,region,income_group
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income
+Albania,ALB,Europe & Central Asia,Upper middle income
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Angola,AGO,Sub-Saharan Africa,Lower middle income
+Argentina,ARG,Latin America & Caribbean,Upper middle income
+Armenia,ARM,Europe & Central Asia,Upper middle income
+Australia,AUS,East Asia & Pacific,High income
+Austria,AUT,Europe & Central Asia,High income
+Azerbaijan,AZE,Europe & Central Asia,Upper middle income
+Bahrain,BHR,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Bangladesh,BGD,South Asia,Lower middle income
+Belarus,BLR,Europe & Central Asia,Upper middle income
+Belgium,BEL,Europe & Central Asia,High income
+Belize,BLZ,Latin America & Caribbean,Upper middle income
+Benin,BEN,Sub-Saharan Africa,Lower middle income
+Bhutan,BTN,South Asia,Lower middle income
+Bolivia,BOL,Latin America & Caribbean,Lower middle income
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income
+Botswana,BWA,Sub-Saharan Africa,Upper middle income
+Brazil,BRA,Latin America & Caribbean,Upper middle income
+Bulgaria,BGR,Europe & Central Asia,High income
+Burkina Faso,BFA,Sub-Saharan Africa,Low income
+Burundi,BDI,Sub-Saharan Africa,Low income
+Cambodia,KHM,East Asia & Pacific,Lower middle income
+Cameroon,CMR,Sub-Saharan Africa,Lower middle income
+Canada,CAN,North America,High income
+Central African Republic,CAF,Sub-Saharan Africa,Low income
+Chad,TCD,Sub-Saharan Africa,Low income
+Chile,CHL,Latin America & Caribbean,High income
+China,CHN,East Asia & Pacific,Upper middle income
+Colombia,COL,Latin America & Caribbean,Upper middle income
+Comoros,COM,Sub-Saharan Africa,Lower middle income
+Congo,COG,Sub-Saharan Africa,Lower middle income
+Costa Rica,CRI,Latin America & Caribbean,High income
+Croatia,HRV,Europe & Central Asia,High income
+Cuba,CUB,Latin America & Caribbean,Upper middle income
+Cyprus,CYP,Europe & Central Asia,High income
+Czechia,CZE,Europe & Central Asia,High income
+Côte d’Ivoire,CIV,Sub-Saharan Africa,Lower middle income
+DR Congo,COD,Sub-Saharan Africa,Low income
+Denmark,DNK,Europe & Central Asia,High income
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income
+Ecuador,ECU,Latin America & Caribbean,Upper middle income
+Egypt,EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+El Salvador,SLV,Latin America & Caribbean,Upper middle income
+Estonia,EST,Europe & Central Asia,High income
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income
+Ethiopia,ETH,Sub-Saharan Africa,Low income
+Finland,FIN,Europe & Central Asia,High income
+France,FRA,Europe & Central Asia,High income
+Gabon,GAB,Sub-Saharan Africa,Upper middle income
+Gambia,GMB,Sub-Saharan Africa,Low income
+Georgia,GEO,Europe & Central Asia,Upper middle income
+Germany,DEU,Europe & Central Asia,High income
+Ghana,GHA,Sub-Saharan Africa,Lower middle income
+Greece,GRC,Europe & Central Asia,High income
+Guatemala,GTM,Latin America & Caribbean,Upper middle income
+Guinea,GIN,Sub-Saharan Africa,Lower middle income
+Guyana,GUY,Latin America & Caribbean,High income
+Haiti,HTI,Latin America & Caribbean,Lower middle income
+Honduras,HND,Latin America & Caribbean,Lower middle income
+Hong Kong SAR of China,HKG,East Asia & Pacific,High income
+Hungary,HUN,Europe & Central Asia,High income
+Iceland,ISL,Europe & Central Asia,High income
+India,IND,South Asia,Lower middle income
+Indonesia,IDN,East Asia & Pacific,Upper middle income
+Iran,IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Iraq,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Ireland,IRL,Europe & Central Asia,High income
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Italy,ITA,Europe & Central Asia,High income
+Jamaica,JAM,Latin America & Caribbean,Upper middle income
+Japan,JPN,East Asia & Pacific,High income
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Kazakhstan,KAZ,Europe & Central Asia,Upper middle income
+Kenya,KEN,Sub-Saharan Africa,Lower middle income
+Kosovo,XKX,Europe & Central Asia,Upper middle income
+Kuwait,KWT,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Kyrgyzstan,KGZ,Europe & Central Asia,Lower middle income
+Lao PDR,LAO,East Asia & Pacific,Lower middle income
+Latvia,LVA,Europe & Central Asia,High income
+Lebanon,LBN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Lesotho,LSO,Sub-Saharan Africa,Lower middle income
+Liberia,LBR,Sub-Saharan Africa,Low income
+Libya,LBY,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Lithuania,LTU,Europe & Central Asia,High income
+Luxembourg,LUX,Europe & Central Asia,High income
+Madagascar,MDG,Sub-Saharan Africa,Low income
+Malawi,MWI,Sub-Saharan Africa,Low income
+Malaysia,MYS,East Asia & Pacific,Upper middle income
+Maldives,MDV,South Asia,Upper middle income
+Mali,MLI,Sub-Saharan Africa,Low income
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Mauritania,MRT,Sub-Saharan Africa,Lower middle income
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income
+Mexico,MEX,Latin America & Caribbean,Upper middle income
+Mongolia,MNG,East Asia & Pacific,Upper middle income
+Montenegro,MNE,Europe & Central Asia,Upper middle income
+Morocco,MAR,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Mozambique,MOZ,Sub-Saharan Africa,Low income
+Myanmar,MMR,East Asia & Pacific,Lower middle income
+Namibia,NAM,Sub-Saharan Africa,Lower middle income
+Nepal,NPL,South Asia,Lower middle income
+Netherlands,NLD,Europe & Central Asia,High income
+New Zealand,NZL,East Asia & Pacific,High income
+Nicaragua,NIC,Latin America & Caribbean,Lower middle income
+Niger,NER,Sub-Saharan Africa,Low income
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income
+North Cyprus,,,
+North Macedonia,MKD,Europe & Central Asia,Upper middle income
+Norway,NOR,Europe & Central Asia,High income
+Oman,OMN,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Panama,PAN,Latin America & Caribbean,High income
+Paraguay,PRY,Latin America & Caribbean,Upper middle income
+Peru,PER,Latin America & Caribbean,Upper middle income
+Philippines,PHL,East Asia & Pacific,Upper middle income
+Poland,POL,Europe & Central Asia,High income
+Portugal,PRT,Europe & Central Asia,High income
+Puerto Rico,PRI,Latin America & Caribbean,High income
+Qatar,QAT,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Republic of Korea,KOR,East Asia & Pacific,High income
+Republic of Moldova,MDA,Europe & Central Asia,Upper middle income
+Romania,ROU,Europe & Central Asia,High income
+Russian Federation,RUS,Europe & Central Asia,High income
+Rwanda,RWA,Sub-Saharan Africa,Low income
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income
+Senegal,SEN,Sub-Saharan Africa,Lower middle income
+Serbia,SRB,Europe & Central Asia,Upper middle income
+Sierra Leone,SLE,Sub-Saharan Africa,Low income
+Singapore,SGP,East Asia & Pacific,High income
+Slovakia,SVK,Europe & Central Asia,High income
+Slovenia,SVN,Europe & Central Asia,High income
+Somalia,SOM,Sub-Saharan Africa,Low income
+Somaliland Region,,,
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income
+South Sudan,SSD,Sub-Saharan Africa,Low income
+Spain,ESP,Europe & Central Asia,High income
+Sri Lanka,LKA,South Asia,Upper middle income
+State of Palestine,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Sudan,SDN,Sub-Saharan Africa,Low income
+Suriname,SUR,Latin America & Caribbean,Upper middle income
+Swaziland,SWZ,Sub-Saharan Africa,Lower middle income
+Sweden,SWE,Europe & Central Asia,High income
+Switzerland,CHE,Europe & Central Asia,High income
+Syria,SYR,"Middle East, North Africa, Afghanistan & Pakistan",Low income
+Taiwan Province of China,TWN,,
+Tajikistan,TJK,Europe & Central Asia,Lower middle income
+Tanzania,TZA,Sub-Saharan Africa,Lower middle income
+Thailand,THA,East Asia & Pacific,Upper middle income
+Togo,TGO,Sub-Saharan Africa,Lower middle income
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Turkmenistan,TKM,Europe & Central Asia,Upper middle income
+Türkiye,TUR,Europe & Central Asia,Upper middle income
+Uganda,UGA,Sub-Saharan Africa,Low income
+Ukraine,UKR,Europe & Central Asia,Upper middle income
+United Arab Emirates,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income
+United Kingdom,GBR,Europe & Central Asia,High income
+United States,USA,North America,High income
+Uruguay,URY,Latin America & Caribbean,High income
+Uzbekistan,UZB,Europe & Central Asia,Lower middle income
+Venezuela,VEN,Latin America & Caribbean,Lower middle income
+Viet Nam,VNM,East Asia & Pacific,Upper middle income
+Yemen,YEM,"Middle East, North Africa, Afghanistan & Pakistan",Low income
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income
