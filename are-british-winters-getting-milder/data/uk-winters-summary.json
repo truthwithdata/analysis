@@ -1,0 +1,798 @@
+{
+ "data_through": "2026-12-07",
+ "first_winter": 1660,
+ "last_winter": 2026,
+ "winters": 367,
+ "baseline_1961_1990": 4.05,
+ "baseline_1991_2020": 4.86,
+ "mean_pre1900": 3.64,
+ "mean_1660_1899": 3.48,
+ "mean_pre1990": 3.65,
+ "mean_post1990": 5.01,
+ "mean_last10": 5.54,
+ "last10_period": "2017-2026",
+ "coldest10": [
+  {
+   "winter": 1684,
+   "label": "1683-84",
+   "djf_mean": -1.17
+  },
+  {
+   "winter": 1740,
+   "label": "1739-40",
+   "djf_mean": -0.37
+  },
+  {
+   "winter": 1963,
+   "label": "1962-63",
+   "djf_mean": -0.32
+  },
+  {
+   "winter": 1814,
+   "label": "1813-14",
+   "djf_mean": 0.41
+  },
+  {
+   "winter": 1795,
+   "label": "1794-95",
+   "djf_mean": 0.46
+  },
+  {
+   "winter": 1879,
+   "label": "1878-79",
+   "djf_mean": 0.62
+  },
+  {
+   "winter": 1695,
+   "label": "1694-95",
+   "djf_mean": 0.67
+  },
+  {
+   "winter": 1716,
+   "label": "1715-16",
+   "djf_mean": 0.79
+  },
+  {
+   "winter": 1679,
+   "label": "1678-79",
+   "djf_mean": 0.98
+  },
+  {
+   "winter": 1681,
+   "label": "1680-81",
+   "djf_mean": 0.98
+  }
+ ],
+ "mildest10": [
+  {
+   "winter": 2016,
+   "label": "2015-16",
+   "djf_mean": 6.83
+  },
+  {
+   "winter": 1869,
+   "label": "1868-69",
+   "djf_mean": 6.74
+  },
+  {
+   "winter": 2007,
+   "label": "2006-07",
+   "djf_mean": 6.55
+  },
+  {
+   "winter": 1834,
+   "label": "1833-34",
+   "djf_mean": 6.55
+  },
+  {
+   "winter": 2024,
+   "label": "2023-24",
+   "djf_mean": 6.53
+  },
+  {
+   "winter": 1989,
+   "label": "1988-89",
+   "djf_mean": 6.5
+  },
+  {
+   "winter": 1975,
+   "label": "1974-75",
+   "djf_mean": 6.43
+  },
+  {
+   "winter": 1686,
+   "label": "1685-86",
+   "djf_mean": 6.34
+  },
+  {
+   "winter": 2020,
+   "label": "2019-20",
+   "djf_mean": 6.27
+  },
+  {
+   "winter": 1796,
+   "label": "1795-96",
+   "djf_mean": 6.22
+  }
+ ],
+ "mildest10_since_2000": 4,
+ "mildest10_before_1900": 4,
+ "coldest10_since_1900": 1,
+ "cold_winters": {
+  "threshold": 2.0,
+  "pre1990": 39,
+  "pre1990_n": 330,
+  "post1990": 0,
+  "post1990_n": 37,
+  "fisher_one_sided_p": 0.012,
+  "pre1900": 33,
+  "pre1900_n": 240,
+  "last": 1979,
+  "run_since": 47
+ },
+ "mild_winters": {
+  "threshold": 6.0,
+  "pre1990": 8,
+  "post1990": 7
+ },
+ "sd_pre1990": 1.35,
+ "sd_post1990": 1.08,
+ "rolling30_min_since_1700": 3.13,
+ "rolling30_latest": 5.11,
+ "rolling30_max_before_1990": {
+  "value": 4.5,
+  "winter": 1939
+ },
+ "trends": {
+  "djf_mean_1660_2026": {
+   "series": "djf_mean",
+   "start": 1660,
+   "end": 2026,
+   "n": 367,
+   "per_decade": 0.044,
+   "ci_low": 0.031,
+   "ci_high": 0.057,
+   "lag1_autocorrelation": 0.02,
+   "effective_n": 353.6
+  },
+  "djf_mean_1660_1899": {
+   "series": "djf_mean",
+   "start": 1660,
+   "end": 1899,
+   "n": 240,
+   "per_decade": 0.027,
+   "ci_low": 0.002,
+   "ci_high": 0.052,
+   "lag1_autocorrelation": -0.04,
+   "effective_n": 240
+  },
+  "djf_mean_1900_2026": {
+   "series": "djf_mean",
+   "start": 1900,
+   "end": 2026,
+   "n": 127,
+   "per_decade": 0.083,
+   "ci_low": 0.016,
+   "ci_high": 0.149,
+   "lag1_autocorrelation": 0.14,
+   "effective_n": 96.5
+  },
+  "djf_mean_1961_2026": {
+   "series": "djf_mean",
+   "start": 1961,
+   "end": 2026,
+   "n": 66,
+   "per_decade": 0.306,
+   "ci_low": 0.127,
+   "ci_high": 0.486,
+   "lag1_autocorrelation": 0.16,
+   "effective_n": 47.6
+  },
+  "frost_nights_1879_2026": {
+   "series": "frost_nights",
+   "start": 1879,
+   "end": 2026,
+   "n": 148,
+   "per_decade": -1.372,
+   "ci_low": -2.003,
+   "ci_high": -0.741,
+   "lag1_autocorrelation": 0.03,
+   "effective_n": 138.1
+  },
+  "frost_nights_1961_2026": {
+   "series": "frost_nights",
+   "start": 1961,
+   "end": 2026,
+   "n": 66,
+   "per_decade": -2.949,
+   "ci_low": -4.732,
+   "ci_high": -1.167,
+   "lag1_autocorrelation": 0.01,
+   "effective_n": 64.9
+  },
+  "ice_days_1879_2026": {
+   "series": "ice_days",
+   "start": 1879,
+   "end": 2026,
+   "n": 148,
+   "per_decade": -0.169,
+   "ci_low": -0.331,
+   "ci_high": -0.007,
+   "lag1_autocorrelation": 0.12,
+   "effective_n": 115.8
+  },
+  "first_frost_doy_1879_2026": {
+   "series": "first_frost_doy",
+   "start": 1879,
+   "end": 2026,
+   "n": 148,
+   "per_decade": 0.848,
+   "ci_low": 0.245,
+   "ci_high": 1.45,
+   "lag1_autocorrelation": 0.09,
+   "effective_n": 124.2
+  },
+  "last_frost_doy_1879_2026": {
+   "series": "last_frost_doy",
+   "start": 1879,
+   "end": 2026,
+   "n": 148,
+   "per_decade": -1.031,
+   "ci_low": -1.749,
+   "ci_high": -0.313,
+   "lag1_autocorrelation": 0.04,
+   "effective_n": 136.8
+  },
+  "frost_season_days_1879_2026": {
+   "series": "frost_season_days",
+   "start": 1879,
+   "end": 2026,
+   "n": 148,
+   "per_decade": -1.878,
+   "ci_low": -2.782,
+   "ci_high": -0.975,
+   "lag1_autocorrelation": 0.05,
+   "effective_n": 134.5
+  },
+  "days_mean_below_0_1773_2026": {
+   "series": "days_mean_below_0",
+   "start": 1773,
+   "end": 2026,
+   "n": 254,
+   "per_decade": -0.414,
+   "ci_low": -0.58,
+   "ci_high": -0.247,
+   "lag1_autocorrelation": 0.01,
+   "effective_n": 247.6
+  }
+ },
+ "frost": {
+  "1879-1960": {
+   "frost_nights": 47.4,
+   "hard_frost_nights": 5.0,
+   "ice_days": 2.45,
+   "first_frost_typical": "3 November",
+   "last_frost_typical": "14 April",
+   "frost_season_days": 162.3,
+   "days_mean_below_0": 10.4
+  },
+  "1961-1990": {
+   "frost_nights": 44.0,
+   "hard_frost_nights": 5.5,
+   "ice_days": 2.37,
+   "first_frost_typical": "7 November",
+   "last_frost_typical": "10 April",
+   "frost_season_days": 155.4,
+   "days_mean_below_0": 10.7
+  },
+  "1991-2020": {
+   "frost_nights": 36.0,
+   "hard_frost_nights": 2.4,
+   "ice_days": 1.0,
+   "first_frost_typical": "9 November",
+   "last_frost_typical": "8 April",
+   "frost_season_days": 150.9,
+   "days_mean_below_0": 5.7
+  },
+  "2017-2026": {
+   "frost_nights": 29.0,
+   "hard_frost_nights": 1.9,
+   "ice_days": 0.3,
+   "first_frost_typical": "12 November",
+   "last_frost_typical": "8 April",
+   "frost_season_days": 148.6,
+   "days_mean_below_0": 3.8
+  }
+ },
+ "fewest_frost_nights": [
+  {
+   "winter": 2014,
+   "frost_nights": 7.0
+  },
+  {
+   "winter": 1884,
+   "frost_nights": 15.0
+  },
+  {
+   "winter": 1925,
+   "frost_nights": 17.0
+  },
+  {
+   "winter": 2020,
+   "frost_nights": 19.0
+  },
+  {
+   "winter": 2026,
+   "frost_nights": 19.0
+  }
+ ],
+ "most_frost_nights": [
+  {
+   "winter": 1888,
+   "frost_nights": 96.0
+  },
+  {
+   "winter": 1917,
+   "frost_nights": 92.0
+  },
+  {
+   "winter": 1879,
+   "frost_nights": 90.0
+  },
+  {
+   "winter": 1891,
+   "frost_nights": 89.0
+  },
+  {
+   "winter": 1963,
+   "frost_nights": 85.0
+  }
+ ],
+ "coldest_nights": [
+  {
+   "winter": 1982,
+   "coldest_night": -16.1,
+   "coldest_night_date": "1981-12-13"
+  },
+  {
+   "winter": 1895,
+   "coldest_night": -13.7,
+   "coldest_night_date": "1895-02-08"
+  },
+  {
+   "winter": 1947,
+   "coldest_night": -13.6,
+   "coldest_night_date": "1947-02-24"
+  },
+  {
+   "winter": 1940,
+   "coldest_night": -13.3,
+   "coldest_night_date": "1940-01-21"
+  },
+  {
+   "winter": 1963,
+   "coldest_night": -13.2,
+   "coldest_night_date": "1963-01-23"
+  }
+ ],
+ "longest_cold_spells": [
+  {
+   "winter": 1814,
+   "longest_cold_spell": 32.0
+  },
+  {
+   "winter": 1776,
+   "longest_cold_spell": 26.0
+  },
+  {
+   "winter": 1947,
+   "longest_cold_spell": 22.0
+  },
+  {
+   "winter": 1963,
+   "longest_cold_spell": 20.0
+  },
+  {
+   "winter": 1881,
+   "longest_cold_spell": 19.0
+  }
+ ],
+ "ice_free_share": {
+  "1879-1960": 47.6,
+  "1961-1990": 56.7,
+  "2017-2026": 80.0
+ },
+ "last_ice_days_10plus": 2011,
+ "last_frost_nights_70plus": 1979,
+ "current_winter": {
+  "label": "2026-27",
+  "first_frost": "2026-11-13",
+  "frost_nights_so_far": 4,
+  "coldest_night_so_far": -2.9
+ },
+ "w1684": {
+  "label": "1683-84",
+  "djf_mean": -1.17,
+  "djf_tmax": null,
+  "djf_tmin": null,
+  "coldest_month": "Jan",
+  "coldest_month_mean": -3.0,
+  "days_mean_below_0": null,
+  "longest_cold_spell": null,
+  "coldest_day_mean": null,
+  "coldest_day_mean_date": null,
+  "frost_nights": null,
+  "hard_frost_nights": null,
+  "ice_days": null,
+  "first_frost": null,
+  "last_frost": null,
+  "first_frost_doy": null,
+  "last_frost_doy": null,
+  "frost_season_days": null,
+  "frost_sep": null,
+  "frost_oct": null,
+  "frost_nov": null,
+  "frost_dec": null,
+  "frost_jan": null,
+  "frost_feb": null,
+  "frost_mar": null,
+  "frost_apr": null,
+  "frost_may": null,
+  "frost_jun": null,
+  "coldest_night": null,
+  "coldest_night_date": null,
+  "complete": 1,
+  "decade": 1680,
+  "rank_coldest": 1
+ },
+ "w1740": {
+  "label": "1739-40",
+  "djf_mean": -0.37,
+  "djf_tmax": null,
+  "djf_tmin": null,
+  "coldest_month": "Jan",
+  "coldest_month_mean": -2.8,
+  "days_mean_below_0": null,
+  "longest_cold_spell": null,
+  "coldest_day_mean": null,
+  "coldest_day_mean_date": null,
+  "frost_nights": null,
+  "hard_frost_nights": null,
+  "ice_days": null,
+  "first_frost": null,
+  "last_frost": null,
+  "first_frost_doy": null,
+  "last_frost_doy": null,
+  "frost_season_days": null,
+  "frost_sep": null,
+  "frost_oct": null,
+  "frost_nov": null,
+  "frost_dec": null,
+  "frost_jan": null,
+  "frost_feb": null,
+  "frost_mar": null,
+  "frost_apr": null,
+  "frost_may": null,
+  "frost_jun": null,
+  "coldest_night": null,
+  "coldest_night_date": null,
+  "complete": 1,
+  "decade": 1740,
+  "rank_coldest": 2
+ },
+ "w1895": {
+  "label": "1894-95",
+  "djf_mean": 1.27,
+  "djf_tmax": 3.87,
+  "djf_tmin": -1.53,
+  "coldest_month": "Feb",
+  "coldest_month_mean": -1.8,
+  "days_mean_below_0": 30.0,
+  "longest_cold_spell": 14.0,
+  "coldest_day_mean": -8.5,
+  "coldest_day_mean_date": "1895-02-08",
+  "frost_nights": 65.0,
+  "hard_frost_nights": 20.0,
+  "ice_days": 14.0,
+  "first_frost": "1894-10-22",
+  "last_frost": "1895-04-14",
+  "first_frost_doy": 114.0,
+  "last_frost_doy": 288.0,
+  "frost_season_days": 175.0,
+  "frost_sep": 0.0,
+  "frost_oct": 1.0,
+  "frost_nov": 0.0,
+  "frost_dec": 8.0,
+  "frost_jan": 21.0,
+  "frost_feb": 25.0,
+  "frost_mar": 8.0,
+  "frost_apr": 2.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -13.7,
+  "coldest_night_date": "1895-02-08",
+  "complete": 1,
+  "decade": 1890,
+  "rank_coldest": 16
+ },
+ "w1947": {
+  "label": "1946-47",
+  "djf_mean": 1.23,
+  "djf_tmax": 3.6,
+  "djf_tmin": -1.33,
+  "coldest_month": "Feb",
+  "coldest_month_mean": -1.9,
+  "days_mean_below_0": 37.0,
+  "longest_cold_spell": 22.0,
+  "coldest_day_mean": -6.7,
+  "coldest_day_mean_date": "1947-02-24",
+  "frost_nights": 76.0,
+  "hard_frost_nights": 15.0,
+  "ice_days": 21.0,
+  "first_frost": "1946-10-29",
+  "last_frost": "1947-03-16",
+  "first_frost_doy": 121.0,
+  "last_frost_doy": 259.0,
+  "frost_season_days": 139.0,
+  "frost_sep": 0.0,
+  "frost_oct": 2.0,
+  "frost_nov": 0.0,
+  "frost_dec": 17.0,
+  "frost_jan": 16.0,
+  "frost_feb": 26.0,
+  "frost_mar": 15.0,
+  "frost_apr": 0.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -13.6,
+  "coldest_night_date": "1947-02-24",
+  "complete": 1,
+  "decade": 1940,
+  "rank_coldest": 15
+ },
+ "w1963": {
+  "label": "1962-63",
+  "djf_mean": -0.32,
+  "djf_tmax": 2.47,
+  "djf_tmin": -3.13,
+  "coldest_month": "Jan",
+  "coldest_month_mean": -2.1,
+  "days_mean_below_0": 56.0,
+  "longest_cold_spell": 20.0,
+  "coldest_day_mean": -8.4,
+  "coldest_day_mean_date": "1963-01-23",
+  "frost_nights": 85.0,
+  "hard_frost_nights": 30.0,
+  "ice_days": 20.0,
+  "first_frost": "1962-10-27",
+  "last_frost": "1963-03-24",
+  "first_frost_doy": 119.0,
+  "last_frost_doy": 267.0,
+  "frost_season_days": 149.0,
+  "frost_sep": 0.0,
+  "frost_oct": 1.0,
+  "frost_nov": 6.0,
+  "frost_dec": 16.0,
+  "frost_jan": 29.0,
+  "frost_feb": 26.0,
+  "frost_mar": 7.0,
+  "frost_apr": 0.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -13.2,
+  "coldest_night_date": "1963-01-23",
+  "complete": 1,
+  "decade": 1960,
+  "rank_coldest": 3
+ },
+ "w1979": {
+  "label": "1978-79",
+  "djf_mean": 1.51,
+  "djf_tmax": 4.23,
+  "djf_tmin": -1.23,
+  "coldest_month": "Jan",
+  "coldest_month_mean": -0.4,
+  "days_mean_below_0": 29.0,
+  "longest_cold_spell": 9.0,
+  "coldest_day_mean": -4.4,
+  "coldest_day_mean_date": "1979-01-28",
+  "frost_nights": 74.0,
+  "hard_frost_nights": 15.0,
+  "ice_days": 6.0,
+  "first_frost": "1978-11-27",
+  "last_frost": "1979-05-05",
+  "first_frost_doy": 150.0,
+  "last_frost_doy": 309.0,
+  "frost_season_days": 160.0,
+  "frost_sep": 0.0,
+  "frost_oct": 0.0,
+  "frost_nov": 4.0,
+  "frost_dec": 14.0,
+  "frost_jan": 25.0,
+  "frost_feb": 19.0,
+  "frost_mar": 7.0,
+  "frost_apr": 3.0,
+  "frost_may": 2.0,
+  "frost_jun": 0.0,
+  "coldest_night": -11.2,
+  "coldest_night_date": "1979-01-28",
+  "complete": 1,
+  "decade": 1970,
+  "rank_coldest": 27
+ },
+ "w1982": {
+  "label": "1981-82",
+  "djf_mean": 2.43,
+  "djf_tmax": 5.5,
+  "djf_tmin": -0.5,
+  "coldest_month": "Dec",
+  "coldest_month_mean": 0.1,
+  "days_mean_below_0": 26.0,
+  "longest_cold_spell": 9.0,
+  "coldest_day_mean": -8.7,
+  "coldest_day_mean_date": "1981-12-12",
+  "frost_nights": 47.0,
+  "hard_frost_nights": 20.0,
+  "ice_days": 12.0,
+  "first_frost": "1981-10-16",
+  "last_frost": "1982-05-05",
+  "first_frost_doy": 108.0,
+  "last_frost_doy": 309.0,
+  "frost_season_days": 202.0,
+  "frost_sep": 0.0,
+  "frost_oct": 1.0,
+  "frost_nov": 1.0,
+  "frost_dec": 23.0,
+  "frost_jan": 13.0,
+  "frost_feb": 5.0,
+  "frost_mar": 3.0,
+  "frost_apr": 0.0,
+  "frost_may": 1.0,
+  "frost_jun": 0.0,
+  "coldest_night": -16.1,
+  "coldest_night_date": "1981-12-13",
+  "complete": 1,
+  "decade": 1980,
+  "rank_coldest": 58
+ },
+ "w2010": {
+  "label": "2009-10",
+  "djf_mean": 2.53,
+  "djf_tmax": 5.13,
+  "djf_tmin": -0.03,
+  "coldest_month": "Jan",
+  "coldest_month_mean": 1.5,
+  "days_mean_below_0": 16.0,
+  "longest_cold_spell": 8.0,
+  "coldest_day_mean": -4.5,
+  "coldest_day_mean_date": "2010-01-07",
+  "frost_nights": 54.0,
+  "hard_frost_nights": 8.0,
+  "ice_days": 1.0,
+  "first_frost": "2009-12-01",
+  "last_frost": "2010-05-13",
+  "first_frost_doy": 154.0,
+  "last_frost_doy": 317.0,
+  "frost_season_days": 164.0,
+  "frost_sep": 0.0,
+  "frost_oct": 0.0,
+  "frost_nov": 0.0,
+  "frost_dec": 14.0,
+  "frost_jan": 17.0,
+  "frost_feb": 14.0,
+  "frost_mar": 8.0,
+  "frost_apr": 0.0,
+  "frost_may": 1.0,
+  "frost_jun": 0.0,
+  "coldest_night": -8.4,
+  "coldest_night_date": "2010-01-07",
+  "complete": 1,
+  "decade": 2010,
+  "rank_coldest": 65
+ },
+ "w2011": {
+  "label": "2010-11",
+  "djf_mean": 3.13,
+  "djf_tmax": 6.0,
+  "djf_tmin": 0.47,
+  "coldest_month": "Dec",
+  "coldest_month_mean": -0.7,
+  "days_mean_below_0": 20.0,
+  "longest_cold_spell": 11.0,
+  "coldest_day_mean": -7.0,
+  "coldest_day_mean_date": "2010-12-20",
+  "frost_nights": 55.0,
+  "hard_frost_nights": 15.0,
+  "ice_days": 10.0,
+  "first_frost": "2010-10-25",
+  "last_frost": "2011-03-19",
+  "first_frost_doy": 117.0,
+  "last_frost_doy": 262.0,
+  "frost_season_days": 146.0,
+  "frost_sep": 0.0,
+  "frost_oct": 1.0,
+  "frost_nov": 10.0,
+  "frost_dec": 24.0,
+  "frost_jan": 12.0,
+  "frost_feb": 2.0,
+  "frost_mar": 6.0,
+  "frost_apr": 0.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -12.4,
+  "coldest_night_date": "2010-12-20",
+  "complete": 1,
+  "decade": 2010,
+  "rank_coldest": 111
+ },
+ "w2016": {
+  "label": "2015-16",
+  "djf_mean": 6.83,
+  "djf_tmax": 9.8,
+  "djf_tmin": 3.83,
+  "coldest_month": "Feb",
+  "coldest_month_mean": 5.1,
+  "days_mean_below_0": 0.0,
+  "longest_cold_spell": 0.0,
+  "coldest_day_mean": 0.4,
+  "coldest_day_mean_date": "2016-01-16",
+  "frost_nights": 23.0,
+  "hard_frost_nights": 0.0,
+  "ice_days": 0.0,
+  "first_frost": "2015-11-22",
+  "last_frost": "2016-04-28",
+  "first_frost_doy": 145.0,
+  "last_frost_doy": 303.0,
+  "frost_season_days": 159.0,
+  "frost_sep": 0.0,
+  "frost_oct": 0.0,
+  "frost_nov": 2.0,
+  "frost_dec": 0.0,
+  "frost_jan": 5.0,
+  "frost_feb": 8.0,
+  "frost_mar": 5.0,
+  "frost_apr": 3.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -3.2,
+  "coldest_night_date": "2016-02-16",
+  "complete": 1,
+  "decade": 2010,
+  "rank_coldest": 367
+ },
+ "w2026": {
+  "label": "2025-26",
+  "djf_mean": 6.07,
+  "djf_tmax": 8.7,
+  "djf_tmin": 3.5,
+  "coldest_month": "Jan",
+  "coldest_month_mean": 4.4,
+  "days_mean_below_0": 3.0,
+  "longest_cold_spell": 3.0,
+  "coldest_day_mean": -1.4,
+  "coldest_day_mean_date": "2026-01-05",
+  "frost_nights": 19.0,
+  "hard_frost_nights": 2.0,
+  "ice_days": 0.0,
+  "first_frost": "2025-11-18",
+  "last_frost": "2026-03-26",
+  "first_frost_doy": 141.0,
+  "last_frost_doy": 269.0,
+  "frost_season_days": 129.0,
+  "frost_sep": 0.0,
+  "frost_oct": 0.0,
+  "frost_nov": 6.0,
+  "frost_dec": 2.0,
+  "frost_jan": 9.0,
+  "frost_feb": 1.0,
+  "frost_mar": 1.0,
+  "frost_apr": 0.0,
+  "frost_may": 0.0,
+  "frost_jun": 0.0,
+  "coldest_night": -5.8,
+  "coldest_night_date": "2026-01-06",
+  "complete": 1,
+  "decade": 2020,
+  "rank_coldest": 353
+ }
+}
