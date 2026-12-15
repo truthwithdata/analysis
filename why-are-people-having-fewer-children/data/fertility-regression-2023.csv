@@ -1,0 +1,7 @@
+term,coef_per_sd,se_hc1,ci_low,ci_high
+intercept,2.2904,0.0564,2.1799,2.4009
+log2_gdp,-0.6007,0.1231,-0.842,-0.3594
+female_tertiary_enrol,-0.2495,0.0971,-0.4399,-0.0591
+urban_share,0.1362,0.0845,-0.0295,0.3019
+female_lfp,0.1497,0.0657,0.021,0.2784
+log_infant_mortality,0.3329,0.092,0.1526,0.5132

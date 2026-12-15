@@ -1,0 +1,6 @@
+variable,label,countries,spearman_rho,spearman_p,pearson_r,r_squared
+log2_gdp,"GDP per person (PPP, log)",154,-0.826,1.202592293690218e-39,-0.828,0.686
+female_tertiary_enrol,Women in higher education (gross enrolment %),126,-0.801,2.3123880879126177e-29,-0.766,0.587
+urban_share,Urban population (%),160,-0.58,9.31443387089253e-16,-0.581,0.338
+female_lfp,Women's labour force participation (%),159,0.04,0.6143002414830965,0.031,0.001
+log_infant_mortality,Infant mortality (log),158,0.867,6.137262612596649e-49,0.811,0.658
