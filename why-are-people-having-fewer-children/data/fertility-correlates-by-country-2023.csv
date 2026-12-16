@@ -1,0 +1,161 @@
+iso3,country,tfr_2023,gdp_pc_ppp,gdp_pc_ppp_year,female_tertiary_enrol,female_tertiary_enrol_year,urban_share,urban_share_year,female_lfp,female_lfp_year,infant_mortality_wb,infant_mortality_wb_year,wb_region,wb_income,population_2024_thousands
+AFG,Afghanistan,4.84,1964.0,2024.0,5.9,2020.0,25.7,2024,5.1,2024.0,48.3,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Low income,42647.0
+ALB,Albania,1.35,21641.0,2024.0,95.4,2024.0,58.5,2024,58.2,2024.0,8.3,2024.0,Europe & Central Asia,Upper middle income,2792.0
+DZA,Algeria,2.77,15502.0,2024.0,66.1,2024.0,75.3,2024,14.3,2024.0,19.5,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,46814.0
+AGO,Angola,5.12,8753.0,2024.0,9.9,2024.0,70.7,2024,72.4,2024.0,32.1,2024.0,Sub-Saharan Africa ,Lower middle income,37886.0
+AZE,Azerbaijan,1.67,22091.0,2024.0,46.9,2024.0,58.6,2024,61.4,2024.0,12.5,2024.0,Europe & Central Asia,Upper middle income,10337.0
+ARG,Argentina,1.5,26772.0,2024.0,140.2,2023.0,92.3,2024,52.3,2024.0,8.0,2024.0,Latin America & Caribbean ,Upper middle income,45696.0
+AUS,Australia,1.64,60310.0,2024.0,129.2,2024.0,87.6,2024,62.6,2024.0,3.1,2024.0,East Asia & Pacific,High income,26713.0
+AUT,Austria,1.32,63788.0,2024.0,105.4,2024.0,69.5,2024,55.4,2024.0,2.8,2024.0,Europe & Central Asia,High income,9121.0
+BHR,Bahrain,1.82,59060.0,2024.0,79.9,2024.0,100.0,2024,42.4,2024.0,7.3,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,1607.0
+BGD,Bangladesh,2.16,8487.0,2024.0,20.8,2024.0,32.7,2024,38.7,2024.0,24.4,2024.0,South Asia,Lower middle income,173562.0
+ARM,Armenia,1.71,20079.0,2024.0,61.3,2024.0,65.8,2024,51.6,2024.0,8.5,2024.0,Europe & Central Asia,Upper middle income,2974.0
+BEL,Belgium,1.38,63311.0,2024.0,95.6,2023.0,87.6,2024,50.0,2024.0,3.1,2024.0,Europe & Central Asia,High income,11739.0
+BOL,Bolivia (Plurinational State of),2.55,11329.0,2024.0,,,71.2,2024,72.4,2024.0,14.2,2024.0,Latin America & Caribbean ,Lower middle income,12413.0
+BIH,Bosnia and Herzegovina,1.49,20578.0,2024.0,57.7,2023.0,52.1,2024,39.4,2024.0,5.5,2024.0,Europe & Central Asia,Upper middle income,3164.0
+BWA,Botswana,2.73,18108.0,2024.0,26.6,2024.0,67.5,2024,63.4,2024.0,32.1,2024.0,Sub-Saharan Africa ,Upper middle income,2521.0
+BRA,Brazil,1.62,19652.0,2024.0,85.3,2024.0,87.9,2024,53.6,2024.0,12.3,2024.0,Latin America & Caribbean ,Upper middle income,211999.0
+BGR,Bulgaria,1.75,34221.0,2024.0,82.0,2024.0,73.9,2024,50.5,2024.0,4.6,2024.0,Europe & Central Asia,High income,6758.0
+MMR,Myanmar,2.12,5276.0,2024.0,,,30.4,2024,41.0,2024.0,32.8,2024.0,East Asia & Pacific,Lower middle income,54500.0
+BDI,Burundi,4.88,1048.0,2024.0,5.3,2023.0,24.8,2024,79.7,2024.0,30.5,2024.0,Sub-Saharan Africa ,Low income,14048.0
+BLR,Belarus,1.21,29136.0,2024.0,75.6,2024.0,79.2,2024,57.2,2024.0,1.8,2024.0,Europe & Central Asia,Upper middle income,9057.0
+KHM,Cambodia,2.58,7012.0,2024.0,22.7,2024.0,40.9,2024,77.3,2024.0,16.4,2024.0,East Asia & Pacific,Lower middle income,17639.0
+CMR,Cameroon,4.32,4917.0,2024.0,16.4,2024.0,55.4,2024,57.1,2024.0,40.2,2024.0,Sub-Saharan Africa ,Lower middle income,29124.0
+CAN,Canada,1.35,57534.0,2024.0,88.6,2023.0,82.7,2024,60.4,2024.0,4.7,2024.0,North America,High income,39742.0
+CAF,Central African Republic,6.01,1111.0,2024.0,,,44.1,2024,65.5,2024.0,58.8,2024.0,Sub-Saharan Africa ,Low income,5331.0
+LKA,Sri Lanka,1.97,13793.0,2024.0,26.0,2023.0,20.3,2024,31.0,2024.0,5.2,2024.0,South Asia,Upper middle income,23104.0
+TCD,Chad,6.12,2431.0,2024.0,2.5,2020.0,26.9,2024,47.6,2024.0,56.3,2024.0,Sub-Saharan Africa ,Low income,20299.0
+CHL,Chile,1.17,30268.0,2024.0,119.4,2024.0,89.0,2024,52.8,2024.0,5.8,2024.0,Latin America & Caribbean ,High income,19765.0
+CHN,China,1.0,23841.0,2024.0,83.1,2024.0,65.9,2024,59.4,2024.0,4.1,2024.0,East Asia & Pacific,Upper middle income,1419321.0
+COL,Colombia,1.65,18482.0,2024.0,64.3,2022.0,78.5,2024,51.7,2024.0,10.5,2024.0,Latin America & Caribbean ,Upper middle income,52886.0
+COG,Congo,4.16,6153.0,2024.0,8.3,2023.0,63.9,2024,65.6,2024.0,27.0,2024.0,Sub-Saharan Africa ,Lower middle income,6333.0
+COD,Democratic Republic of the Congo,6.05,1602.0,2024.0,4.7,2020.0,44.7,2024,61.9,2024.0,56.4,2024.0,Sub-Saharan Africa ,Low income,109276.0
+CRI,Costa Rica,1.33,27325.0,2024.0,60.5,2019.0,79.3,2024,46.0,2024.0,9.1,2024.0,Latin America & Caribbean ,High income,5130.0
+HRV,Croatia,1.47,42829.0,2024.0,97.7,2023.0,57.5,2024,47.5,2024.0,4.1,2024.0,Europe & Central Asia,High income,3875.0
+CUB,Cuba,1.44,,,57.6,2024.0,77.2,2024,40.4,2024.0,6.8,2024.0,Latin America & Caribbean ,Upper middle income,10980.0
+CYP,Cyprus,1.39,52862.0,2024.0,144.8,2024.0,66.7,2024,61.4,2024.0,4.1,2024.0,Europe & Central Asia,High income,1358.0
+CZE,Czechia,1.45,47973.0,2024.0,76.9,2023.0,72.8,2024,53.7,2024.0,2.1,2024.0,Europe & Central Asia,High income,10736.0
+BEN,Benin,4.56,3901.0,2024.0,7.6,2022.0,52.5,2024,75.0,2024.0,45.2,2024.0,Sub-Saharan Africa ,Lower middle income,14463.0
+DNK,Denmark,1.51,71035.0,2024.0,92.9,2024.0,88.7,2024,60.9,2024.0,3.5,2024.0,Europe & Central Asia,High income,5977.0
+DOM,Dominican Republic,2.24,24230.0,2024.0,76.6,2024.0,72.4,2024,53.3,2024.0,27.7,2024.0,Latin America & Caribbean ,Upper middle income,11428.0
+ECU,Ecuador,1.82,13922.0,2024.0,76.1,2023.0,63.2,2024,52.4,2024.0,10.9,2024.0,Latin America & Caribbean ,Upper middle income,18135.0
+SLV,El Salvador,1.78,11647.0,2024.0,37.9,2024.0,75.1,2024,49.0,2024.0,8.8,2024.0,Latin America & Caribbean ,Upper middle income,6338.0
+GNQ,Equatorial Guinea,4.08,14998.0,2024.0,,,71.4,2024,53.0,2024.0,47.6,2024.0,Sub-Saharan Africa ,Upper middle income,1893.0
+ETH,Ethiopia,3.99,2892.0,2024.0,,,23.6,2024,58.4,2024.0,34.5,2024.0,Sub-Saharan Africa ,Low income,132060.0
+ERI,Eritrea,3.71,,,,,34.5,2024,72.9,2024.0,24.7,2024.0,Sub-Saharan Africa ,Low income,3536.0
+EST,Estonia,1.35,41186.0,2024.0,79.2,2024.0,70.7,2024,61.3,2024.0,1.5,2024.0,Europe & Central Asia,High income,1361.0
+FIN,Finland,1.28,55901.0,2024.0,126.4,2024.0,74.3,2024,56.7,2024.0,1.9,2024.0,Europe & Central Asia,High income,5617.0
+FRA,France,1.64,54799.0,2024.0,82.0,2024.0,78.8,2024,51.8,2024.0,3.4,2024.0,Europe & Central Asia,High income,66549.0
+DJI,Djibouti,2.61,6871.0,2024.0,,,72.9,2024,19.2,2024.0,43.0,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,1169.0
+GAB,Gabon,3.65,18924.0,2024.0,,,91.9,2024,41.8,2024.0,25.9,2024.0,Sub-Saharan Africa ,Upper middle income,2539.0
+GEO,Georgia,1.81,24147.0,2024.0,84.1,2023.0,61.1,2024,56.7,2024.0,7.5,2024.0,Europe & Central Asia,Upper middle income,3808.0
+GMB,Gambia,4.01,3058.0,2024.0,23.1,2024.0,64.3,2024,45.4,2024.0,32.7,2024.0,Sub-Saharan Africa ,Low income,2760.0
+PSE,State of Palestine,3.31,4191.0,2024.0,54.8,2023.0,87.1,2024,18.9,2022.0,17.0,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5495.0
+DEU,Germany,1.44,62655.0,2024.0,80.9,2024.0,82.0,2024,55.6,2024.0,3.1,2024.0,Europe & Central Asia,High income,84552.0
+GHA,Ghana,3.4,7073.0,2024.0,21.6,2024.0,58.4,2024,55.7,2024.0,27.5,2024.0,Sub-Saharan Africa ,Lower middle income,34427.0
+GRC,Greece,1.33,37474.0,2024.0,171.1,2023.0,79.0,2024,45.0,2024.0,3.2,2024.0,Europe & Central Asia,High income,10048.0
+GTM,Guatemala,2.31,12644.0,2024.0,30.5,2023.0,56.0,2024,38.4,2024.0,17.2,2024.0,Latin America & Caribbean ,Upper middle income,18406.0
+GIN,Guinea,4.22,4016.0,2024.0,,,38.1,2024,42.9,2024.0,59.8,2024.0,Sub-Saharan Africa ,Lower middle income,14755.0
+HTI,Haiti,2.66,2784.0,2024.0,,,55.0,2024,58.3,2024.0,39.0,2024.0,Latin America & Caribbean ,Lower middle income,11773.0
+HND,Honduras,2.5,6591.0,2024.0,28.1,2024.0,58.8,2024,39.6,2024.0,12.8,2024.0,Latin America & Caribbean ,Lower middle income,10826.0
+HKG,"China, Hong Kong SAR",0.72,66186.0,2024.0,126.0,2024.0,100.0,2024,52.3,2024.0,,,East Asia & Pacific,High income,7415.0
+HUN,Hungary,1.49,40747.0,2024.0,67.8,2024.0,70.5,2024,54.4,2024.0,3.1,2024.0,Europe & Central Asia,High income,9676.0
+IND,India,1.98,9416.0,2024.0,35.4,2024.0,35.4,2024,32.4,2024.0,23.3,2024.0,South Asia,Lower middle income,1450936.0
+IDN,Indonesia,2.13,14471.0,2024.0,49.9,2023.0,58.8,2024,53.6,2024.0,15.2,2024.0,East Asia & Pacific,Upper middle income,283488.0
+IRN,Iran (Islamic Republic of),1.7,17484.0,2024.0,59.1,2022.0,77.0,2024,14.1,2024.0,10.3,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,91568.0
+IRQ,Iraq,3.25,12725.0,2024.0,,,69.9,2024,11.0,2024.0,20.1,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,46042.0
+IRL,Ireland,1.6,118833.0,2024.0,85.7,2022.0,64.3,2024,59.8,2024.0,3.4,2024.0,Europe & Central Asia,High income,5255.0
+ISR,Israel,2.83,47389.0,2024.0,66.5,2024.0,91.5,2024,62.2,2024.0,2.7,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,9387.0
+ITA,Italy,1.2,53285.0,2024.0,89.6,2023.0,69.6,2024,41.0,2024.0,2.3,2024.0,Europe & Central Asia,High income,59343.0
+CIV,Côte d'Ivoire,4.28,6747.0,2024.0,12.2,2024.0,54.0,2024,59.5,2024.0,44.8,2024.0,Sub-Saharan Africa ,Lower middle income,31934.0
+JAM,Jamaica,1.36,11340.0,2024.0,,,58.9,2024,62.9,2024.0,16.4,2024.0,Latin America & Caribbean ,Upper middle income,2839.0
+JPN,Japan,1.21,47480.0,2024.0,63.6,2023.0,92.2,2024,55.6,2024.0,1.8,2024.0,East Asia & Pacific,High income,123753.0
+KAZ,Kazakhstan,3.01,35974.0,2024.0,58.4,2024.0,62.1,2024,65.3,2024.0,7.4,2024.0,Europe & Central Asia,Upper middle income,20593.0
+JOR,Jordan,2.64,10468.0,2024.0,43.6,2024.0,93.0,2024,16.0,2024.0,12.0,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,11553.0
+KEN,Kenya,3.21,5842.0,2024.0,9.2,2024.0,31.9,2024,63.0,2024.0,34.2,2024.0,Sub-Saharan Africa ,Lower middle income,56433.0
+PRK,Dem. People's Republic of Korea,1.78,,,,,63.9,2024,77.7,2024.0,13.3,2024.0,East Asia & Pacific,Low income,26499.0
+KOR,Republic of Korea,0.72,55071.0,2024.0,105.2,2024.0,81.2,2024,56.8,2024.0,2.3,2024.0,East Asia & Pacific,High income,51718.0
+XKX,Kosovo (under UNSC res. 1244),1.55,15716.0,2024.0,,,50.3,2024,,,8.0,2024.0,Europe & Central Asia,Upper middle income,1685.0
+KWT,Kuwait,1.52,46664.0,2024.0,65.9,2021.0,100.0,2024,47.3,2024.0,7.0,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,4935.0
+KGZ,Kyrgyzstan,2.8,7211.0,2024.0,59.4,2024.0,34.7,2024,44.3,2024.0,14.8,2024.0,Europe & Central Asia,Lower middle income,7186.0
+LAO,Lao People's Democratic Republic,2.42,8600.0,2024.0,12.7,2023.0,39.6,2024,61.5,2024.0,27.2,2024.0,East Asia & Pacific,Lower middle income,7770.0
+LBN,Lebanon,2.24,10469.0,2024.0,57.1,2019.0,90.7,2024,22.2,2023.0,15.3,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5806.0
+LSO,Lesotho,2.69,2698.0,2024.0,,,43.7,2024,48.5,2024.0,56.3,2024.0,Sub-Saharan Africa ,Lower middle income,2337.0
+LVA,Latvia,1.34,37615.0,2024.0,99.5,2024.0,68.5,2024,55.5,2024.0,2.2,2024.0,Europe & Central Asia,High income,1872.0
+LBR,Liberia,3.95,1646.0,2024.0,,,55.5,2024,72.0,2024.0,63.2,2024.0,Sub-Saharan Africa ,Low income,5613.0
+LBY,Libya,2.35,12584.0,2024.0,,,87.9,2024,33.3,2024.0,7.9,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,7381.0
+LTU,Lithuania,1.2,47462.0,2024.0,90.1,2024.0,68.8,2024,57.9,2024.0,2.8,2024.0,Europe & Central Asia,High income,2859.0
+MDG,Madagascar,3.97,1659.0,2024.0,6.2,2023.0,32.4,2024,82.9,2024.0,43.0,2024.0,Sub-Saharan Africa ,Low income,31965.0
+MWI,Malawi,3.65,1634.0,2024.0,2.2,2022.0,17.3,2024,58.5,2024.0,38.0,2024.0,Sub-Saharan Africa ,Low income,21655.0
+MYS,Malaysia,1.55,34116.0,2024.0,45.8,2024.0,76.9,2024,51.6,2024.0,7.0,2024.0,East Asia & Pacific,Upper middle income,35558.0
+MLI,Mali,5.61,2918.0,2024.0,,,31.6,2024,53.1,2024.0,47.5,2024.0,Sub-Saharan Africa ,Low income,24479.0
+MRT,Mauritania,4.7,6483.0,2024.0,4.4,2020.0,60.6,2024,26.2,2024.0,30.2,2024.0,Sub-Saharan Africa ,Lower middle income,5169.0
+MUS,Mauritius,1.24,27845.0,2024.0,55.1,2024.0,39.0,2024,47.4,2024.0,13.8,2024.0,Sub-Saharan Africa ,Upper middle income,1271.0
+MEX,Mexico,1.91,21970.0,2024.0,52.4,2024.0,79.8,2024,47.4,2024.0,12.1,2024.0,Latin America & Caribbean ,Upper middle income,130861.0
+MNG,Mongolia,2.68,16843.0,2024.0,87.8,2024.0,71.0,2024,52.1,2024.0,11.2,2024.0,East Asia & Pacific,Upper middle income,3476.0
+MDA,Republic of Moldova,1.73,16394.0,2024.0,84.8,2024.0,43.5,2024,72.2,2024.0,15.1,2024.0,Europe & Central Asia,Upper middle income,3035.0
+MAR,Morocco,2.23,9163.0,2024.0,53.5,2024.0,62.8,2024,19.8,2024.0,14.7,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,38081.0
+MOZ,Mozambique,4.76,1501.0,2024.0,,,36.4,2024,77.2,2024.0,43.7,2024.0,Sub-Saharan Africa ,Low income,34632.0
+OMN,Oman,2.53,36721.0,2024.0,56.6,2024.0,79.4,2024,30.1,2024.0,8.3,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,5282.0
+NAM,Namibia,3.21,10276.0,2024.0,33.1,2022.0,50.4,2024,54.9,2024.0,36.4,2024.0,Sub-Saharan Africa ,Lower middle income,3030.0
+NPL,Nepal,1.98,5047.0,2024.0,23.9,2024.0,66.8,2024,27.4,2024.0,22.2,2024.0,South Asia,Lower middle income,29651.0
+NLD,Netherlands,1.43,70494.0,2024.0,94.4,2023.0,95.6,2024,62.9,2024.0,3.4,2024.0,Europe & Central Asia,High income,18229.0
+NZL,New Zealand,1.67,48325.0,2024.0,96.3,2024.0,83.9,2024,66.3,2024.0,4.0,2024.0,East Asia & Pacific,High income,5214.0
+NIC,Nicaragua,2.22,7661.0,2024.0,35.7,2023.0,59.3,2024,51.1,2024.0,9.4,2024.0,Latin America & Caribbean ,Lower middle income,6916.0
+NER,Niger,6.06,1796.0,2024.0,3.2,2019.0,18.0,2024,72.8,2024.0,65.6,2024.0,Sub-Saharan Africa ,Low income,27032.0
+NGA,Nigeria,4.48,7994.0,2024.0,,,63.0,2024,80.7,2024.0,69.8,2024.0,Sub-Saharan Africa ,Lower middle income,232679.0
+NOR,Norway,1.4,94804.0,2024.0,115.4,2024.0,83.3,2024,62.3,2024.0,2.0,2024.0,Europe & Central Asia,High income,5577.0
+PAK,Pakistan,3.61,5502.0,2024.0,11.0,2024.0,39.2,2024,24.0,2024.0,48.2,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,251269.0
+PAN,Panama,2.12,36395.0,2024.0,66.3,2023.0,66.0,2024,54.8,2024.0,12.0,2024.0,Latin America & Caribbean ,High income,4516.0
+PNG,Papua New Guinea,3.1,4293.0,2024.0,,,15.4,2024,50.7,2024.0,31.3,2024.0,East Asia & Pacific,Lower middle income,10577.0
+PRY,Paraguay,2.42,16367.0,2024.0,,,69.9,2024,58.9,2024.0,14.5,2024.0,Latin America & Caribbean ,Upper middle income,6929.0
+PER,Peru,1.98,15709.0,2024.0,,,85.2,2024,64.9,2024.0,11.0,2024.0,Latin America & Caribbean ,Upper middle income,34218.0
+PHL,Philippines,1.92,10378.0,2024.0,53.3,2024.0,55.5,2024,50.5,2024.0,21.7,2024.0,East Asia & Pacific,Upper middle income,115844.0
+POL,Poland,1.3,45153.0,2024.0,99.5,2024.0,60.0,2024,51.9,2024.0,3.6,2024.0,Europe & Central Asia,High income,38539.0
+PRT,Portugal,1.51,42228.0,2024.0,85.4,2023.0,61.3,2024,54.9,2024.0,2.7,2024.0,Europe & Central Asia,High income,10425.0
+GNB,Guinea-Bissau,3.84,2718.0,2024.0,,,46.1,2024,60.2,2024.0,42.1,2024.0,Sub-Saharan Africa ,Low income,2201.0
+TLS,Timor-Leste,2.71,3891.0,2024.0,31.6,2023.0,28.7,2024,61.5,2024.0,34.6,2024.0,East Asia & Pacific,Lower middle income,1401.0
+PRI,Puerto Rico,0.94,44216.0,2024.0,95.9,2023.0,94.3,2024,36.7,2024.0,,,Latin America & Caribbean ,High income,3242.0
+QAT,Qatar,1.73,111314.0,2024.0,69.4,2024.0,99.3,2024,61.8,2024.0,4.8,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,3048.0
+ROU,Romania,1.71,40504.0,2024.0,63.0,2023.0,52.2,2024,41.9,2024.0,6.0,2024.0,Europe & Central Asia,High income,19015.0
+RUS,Russian Federation,1.45,41891.0,2024.0,62.7,2024.0,75.1,2024,55.2,2024.0,4.1,2024.0,Europe & Central Asia,High income,144820.0
+RWA,Rwanda,3.7,3325.0,2024.0,8.4,2024.0,29.9,2024,57.1,2024.0,29.4,2024.0,Sub-Saharan Africa ,Low income,14257.0
+SAU,Saudi Arabia,2.28,63194.0,2024.0,84.2,2024.0,84.5,2024,33.3,2024.0,4.7,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,33963.0
+SEN,Senegal,3.82,4478.0,2024.0,16.2,2024.0,55.2,2024,38.0,2024.0,28.9,2024.0,Sub-Saharan Africa ,Lower middle income,18502.0
+SRB,Serbia,1.5,26901.0,2024.0,83.1,2024.0,62.4,2024,52.6,2024.0,4.6,2024.0,Europe & Central Asia,Upper middle income,6736.0
+SLE,Sierra Leone,3.79,3099.0,2024.0,,,45.4,2024,51.8,2024.0,54.6,2024.0,Sub-Saharan Africa ,Low income,8642.0
+SGP,Singapore,0.94,134549.0,2024.0,102.1,2023.0,100.0,2024,63.1,2024.0,2.2,2024.0,East Asia & Pacific,High income,5832.0
+SVK,Slovakia,1.56,40302.0,2024.0,64.9,2024.0,53.2,2024,55.5,2024.0,5.3,2024.0,Europe & Central Asia,High income,5507.0
+VNM,Viet Nam,1.91,14396.0,2024.0,40.9,2024.0,38.5,2024,68.9,2024.0,12.0,2024.0,East Asia & Pacific,Upper middle income,100988.0
+SVN,Slovenia,1.58,48658.0,2024.0,97.8,2023.0,55.8,2024,52.6,2024.0,1.8,2024.0,Europe & Central Asia,High income,2119.0
+SOM,Somalia,6.13,1409.0,2024.0,,,54.6,2024,20.7,2024.0,65.4,2024.0,Sub-Saharan Africa ,Low income,19009.0
+ZAF,South Africa,2.22,13598.0,2024.0,29.8,2023.0,63.7,2024,49.8,2024.0,24.2,2024.0,Sub-Saharan Africa ,Upper middle income,64007.0
+ZWE,Zimbabwe,3.72,5212.0,2024.0,8.7,2024.0,39.9,2024,62.1,2024.0,62.4,2024.0,Sub-Saharan Africa ,Lower middle income,16634.0
+ESP,Spain,1.21,48460.0,2024.0,106.5,2024.0,80.3,2024,53.2,2024.0,2.6,2024.0,Europe & Central Asia,High income,47911.0
+SSD,South Sudan,3.86,,,,,21.4,2024,70.4,2023.0,71.9,2024.0,Sub-Saharan Africa ,Low income,11943.0
+SDN,Sudan,4.32,1861.0,2024.0,,,34.9,2024,14.5,2022.0,42.9,2024.0,Sub-Saharan Africa ,Low income,50449.0
+SWZ,Eswatini,2.75,10386.0,2024.0,,,26.2,2024,48.4,2024.0,42.2,2024.0,Sub-Saharan Africa ,Lower middle income,1243.0
+SWE,Sweden,1.43,62558.0,2024.0,106.1,2024.0,88.9,2024,61.7,2024.0,2.0,2024.0,Europe & Central Asia,High income,10607.0
+CHE,Switzerland,1.43,85448.0,2024.0,78.5,2024.0,85.5,2024,62.5,2024.0,3.4,2024.0,Europe & Central Asia,High income,8922.0
+SYR,Syrian Arab Republic,2.71,4579.0,2022.0,,,72.1,2024,12.8,2024.0,17.7,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Low income,24673.0
+TJK,Tajikistan,3.07,4756.0,2024.0,34.7,2024.0,26.2,2024,21.9,2024.0,23.5,2024.0,Europe & Central Asia,Lower middle income,10591.0
+THA,Thailand,1.21,21882.0,2024.0,51.6,2024.0,61.9,2024,59.5,2024.0,7.7,2024.0,East Asia & Pacific,Upper middle income,71668.0
+TGO,Togo,4.19,3351.0,2024.0,10.8,2020.0,43.8,2024,56.6,2024.0,34.8,2024.0,Sub-Saharan Africa ,Lower middle income,9515.0
+TTO,Trinidad and Tobago,1.53,31960.0,2024.0,29.8,2024.0,54.0,2024,48.1,2024.0,17.0,2024.0,Latin America & Caribbean ,High income,1508.0
+ARE,United Arab Emirates,1.2,69702.0,2024.0,72.6,2024.0,85.8,2024,52.5,2024.0,3.8,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",High income,11027.0
+TUN,Tunisia,1.83,12775.0,2024.0,49.4,2023.0,70.4,2024,26.6,2024.0,9.7,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,12277.0
+TUR,Türkiye,1.62,36154.0,2024.0,110.0,2023.0,89.3,2024,36.8,2024.0,8.0,2024.0,Europe & Central Asia,Upper middle income,87474.0
+TKM,Turkmenistan,2.69,18471.0,2024.0,21.2,2024.0,47.1,2024,38.4,2024.0,30.4,2024.0,Europe & Central Asia,Upper middle income,7494.0
+UGA,Uganda,4.28,2880.0,2024.0,,,31.3,2024,75.6,2024.0,35.9,2024.0,Sub-Saharan Africa ,Low income,50015.0
+UKR,Ukraine,0.98,16371.0,2024.0,80.2,2024.0,69.5,2024,47.7,2021.0,7.6,2024.0,Europe & Central Asia,Upper middle income,37860.0
+MKD,North Macedonia,1.46,24203.0,2024.0,65.0,2023.0,62.6,2024,42.9,2024.0,2.5,2024.0,Europe & Central Asia,Upper middle income,1823.0
+EGY,Egypt,2.75,16798.0,2024.0,37.5,2024.0,42.8,2024,18.5,2024.0,20.8,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,116538.0
+GBR,United Kingdom,1.56,53412.0,2024.0,93.5,2023.0,83.2,2024,57.5,2024.0,4.1,2024.0,Europe & Central Asia,High income,69138.0
+TZA,United Republic of Tanzania,4.61,3713.0,2024.0,3.6,2024.0,36.2,2024,80.3,2024.0,28.7,2024.0,Sub-Saharan Africa ,Lower middle income,68560.0
+USA,United States of America,1.62,75698.0,2024.0,94.9,2022.0,80.1,2024,56.6,2024.0,5.5,2024.0,North America,High income,345427.0
+BFA,Burkina Faso,4.19,2549.0,2024.0,8.5,2024.0,28.3,2024,64.1,2024.0,43.6,2024.0,Sub-Saharan Africa ,Low income,23549.0
+URY,Uruguay,1.41,32149.0,2024.0,101.6,2023.0,95.6,2024,57.3,2024.0,6.2,2024.0,Latin America & Caribbean ,High income,3387.0
+UZB,Uzbekistan,3.5,10997.0,2024.0,60.0,2024.0,51.0,2024,41.3,2024.0,12.8,2024.0,Europe & Central Asia,Lower middle income,36362.0
+VEN,Venezuela (Bolivarian Republic of),2.08,,,,,89.3,2024,37.3,2024.0,21.2,2024.0,Latin America & Caribbean ,Lower middle income,28406.0
+YEM,Yemen,4.59,,,,,36.8,2024,4.7,2024.0,33.8,2024.0,"Middle East, North Africa, Afghanistan & Pakistan",Low income,40583.0
+ZMB,Zambia,4.1,3708.0,2024.0,,,45.5,2024,56.4,2024.0,34.6,2024.0,Sub-Saharan Africa ,Lower middle income,21315.0

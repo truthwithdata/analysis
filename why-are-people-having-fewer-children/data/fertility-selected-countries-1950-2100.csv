@@ -1,0 +1,849 @@
+iso3,name,year,tfr,kind
+WLD,World,1950,4.85,estimate
+WLD,World,1951,4.82,estimate
+WLD,World,1952,5.0,estimate
+WLD,World,1953,4.92,estimate
+WLD,World,1954,5.0,estimate
+WLD,World,1955,5.0,estimate
+WLD,World,1956,4.93,estimate
+WLD,World,1957,5.07,estimate
+WLD,World,1958,4.93,estimate
+WLD,World,1959,4.74,estimate
+WLD,World,1960,4.7,estimate
+WLD,World,1961,4.57,estimate
+WLD,World,1962,5.02,estimate
+WLD,World,1963,5.31,estimate
+WLD,World,1964,5.12,estimate
+WLD,World,1965,5.07,estimate
+WLD,World,1966,4.96,estimate
+WLD,World,1967,4.85,estimate
+WLD,World,1968,4.96,estimate
+WLD,World,1969,4.87,estimate
+WLD,World,1970,4.83,estimate
+WLD,World,1971,4.68,estimate
+WLD,World,1972,4.54,estimate
+WLD,World,1973,4.42,estimate
+WLD,World,1974,4.26,estimate
+WLD,World,1975,4.08,estimate
+WLD,World,1976,3.97,estimate
+WLD,World,1977,3.85,estimate
+WLD,World,1978,3.79,estimate
+WLD,World,1979,3.77,estimate
+WLD,World,1980,3.74,estimate
+WLD,World,1981,3.71,estimate
+WLD,World,1982,3.71,estimate
+WLD,World,1983,3.58,estimate
+WLD,World,1984,3.55,estimate
+WLD,World,1985,3.51,estimate
+WLD,World,1986,3.5,estimate
+WLD,World,1987,3.48,estimate
+WLD,World,1988,3.39,estimate
+WLD,World,1989,3.35,estimate
+WLD,World,1990,3.31,estimate
+WLD,World,1991,3.13,estimate
+WLD,World,1992,3.04,estimate
+WLD,World,1993,2.98,estimate
+WLD,World,1994,2.93,estimate
+WLD,World,1995,2.89,estimate
+WLD,World,1996,2.85,estimate
+WLD,World,1997,2.81,estimate
+WLD,World,1998,2.78,estimate
+WLD,World,1999,2.75,estimate
+WLD,World,2000,2.75,estimate
+WLD,World,2001,2.71,estimate
+WLD,World,2002,2.68,estimate
+WLD,World,2003,2.66,estimate
+WLD,World,2004,2.65,estimate
+WLD,World,2005,2.63,estimate
+WLD,World,2006,2.62,estimate
+WLD,World,2007,2.62,estimate
+WLD,World,2008,2.63,estimate
+WLD,World,2009,2.62,estimate
+WLD,World,2010,2.6,estimate
+WLD,World,2011,2.59,estimate
+WLD,World,2012,2.61,estimate
+WLD,World,2013,2.57,estimate
+WLD,World,2014,2.56,estimate
+WLD,World,2015,2.54,estimate
+WLD,World,2016,2.54,estimate
+WLD,World,2017,2.5,estimate
+WLD,World,2018,2.44,estimate
+WLD,World,2019,2.4,estimate
+WLD,World,2020,2.32,estimate
+WLD,World,2021,2.29,estimate
+WLD,World,2022,2.27,estimate
+WLD,World,2023,2.25,estimate
+WLD,World,2024,2.25,projection
+WLD,World,2025,2.24,projection
+WLD,World,2026,2.23,projection
+WLD,World,2027,2.22,projection
+WLD,World,2028,2.21,projection
+WLD,World,2029,2.2,projection
+WLD,World,2030,2.2,projection
+WLD,World,2031,2.19,projection
+WLD,World,2032,2.18,projection
+WLD,World,2033,2.17,projection
+WLD,World,2034,2.16,projection
+WLD,World,2035,2.15,projection
+WLD,World,2036,2.15,projection
+WLD,World,2037,2.14,projection
+WLD,World,2038,2.13,projection
+WLD,World,2039,2.13,projection
+WLD,World,2040,2.13,projection
+WLD,World,2041,2.12,projection
+WLD,World,2042,2.12,projection
+WLD,World,2043,2.12,projection
+WLD,World,2044,2.12,projection
+WLD,World,2045,2.12,projection
+WLD,World,2046,2.11,projection
+WLD,World,2047,2.11,projection
+WLD,World,2048,2.11,projection
+WLD,World,2049,2.1,projection
+WLD,World,2050,2.1,projection
+WLD,World,2060,2.03,projection
+WLD,World,2070,1.97,projection
+WLD,World,2080,1.92,projection
+WLD,World,2090,1.88,projection
+WLD,World,2100,1.84,projection
+GBR,United Kingdom,1950,2.22,estimate
+GBR,United Kingdom,1951,2.19,estimate
+GBR,United Kingdom,1952,2.19,estimate
+GBR,United Kingdom,1953,2.23,estimate
+GBR,United Kingdom,1954,2.25,estimate
+GBR,United Kingdom,1955,2.28,estimate
+GBR,United Kingdom,1956,2.37,estimate
+GBR,United Kingdom,1957,2.47,estimate
+GBR,United Kingdom,1958,2.55,estimate
+GBR,United Kingdom,1959,2.6,estimate
+GBR,United Kingdom,1960,2.7,estimate
+GBR,United Kingdom,1961,2.79,estimate
+GBR,United Kingdom,1962,2.87,estimate
+GBR,United Kingdom,1963,2.91,estimate
+GBR,United Kingdom,1964,2.93,estimate
+GBR,United Kingdom,1965,2.87,estimate
+GBR,United Kingdom,1966,2.78,estimate
+GBR,United Kingdom,1967,2.68,estimate
+GBR,United Kingdom,1968,2.59,estimate
+GBR,United Kingdom,1969,2.5,estimate
+GBR,United Kingdom,1970,2.42,estimate
+GBR,United Kingdom,1971,2.34,estimate
+GBR,United Kingdom,1972,2.18,estimate
+GBR,United Kingdom,1973,2.04,estimate
+GBR,United Kingdom,1974,1.91,estimate
+GBR,United Kingdom,1975,1.81,estimate
+GBR,United Kingdom,1976,1.74,estimate
+GBR,United Kingdom,1977,1.69,estimate
+GBR,United Kingdom,1978,1.75,estimate
+GBR,United Kingdom,1979,1.86,estimate
+GBR,United Kingdom,1980,1.89,estimate
+GBR,United Kingdom,1981,1.82,estimate
+GBR,United Kingdom,1982,1.78,estimate
+GBR,United Kingdom,1983,1.77,estimate
+GBR,United Kingdom,1984,1.77,estimate
+GBR,United Kingdom,1985,1.79,estimate
+GBR,United Kingdom,1986,1.78,estimate
+GBR,United Kingdom,1987,1.81,estimate
+GBR,United Kingdom,1988,1.82,estimate
+GBR,United Kingdom,1989,1.79,estimate
+GBR,United Kingdom,1990,1.83,estimate
+GBR,United Kingdom,1991,1.82,estimate
+GBR,United Kingdom,1992,1.79,estimate
+GBR,United Kingdom,1993,1.76,estimate
+GBR,United Kingdom,1994,1.74,estimate
+GBR,United Kingdom,1995,1.71,estimate
+GBR,United Kingdom,1996,1.72,estimate
+GBR,United Kingdom,1997,1.72,estimate
+GBR,United Kingdom,1998,1.71,estimate
+GBR,United Kingdom,1999,1.68,estimate
+GBR,United Kingdom,2000,1.64,estimate
+GBR,United Kingdom,2001,1.62,estimate
+GBR,United Kingdom,2002,1.63,estimate
+GBR,United Kingdom,2003,1.7,estimate
+GBR,United Kingdom,2004,1.75,estimate
+GBR,United Kingdom,2005,1.76,estimate
+GBR,United Kingdom,2006,1.81,estimate
+GBR,United Kingdom,2007,1.86,estimate
+GBR,United Kingdom,2008,1.9,estimate
+GBR,United Kingdom,2009,1.89,estimate
+GBR,United Kingdom,2010,1.92,estimate
+GBR,United Kingdom,2011,1.91,estimate
+GBR,United Kingdom,2012,1.91,estimate
+GBR,United Kingdom,2013,1.83,estimate
+GBR,United Kingdom,2014,1.81,estimate
+GBR,United Kingdom,2015,1.8,estimate
+GBR,United Kingdom,2016,1.78,estimate
+GBR,United Kingdom,2017,1.73,estimate
+GBR,United Kingdom,2018,1.68,estimate
+GBR,United Kingdom,2019,1.63,estimate
+GBR,United Kingdom,2020,1.57,estimate
+GBR,United Kingdom,2021,1.58,estimate
+GBR,United Kingdom,2022,1.56,estimate
+GBR,United Kingdom,2023,1.56,estimate
+GBR,United Kingdom,2024,1.55,projection
+GBR,United Kingdom,2025,1.54,projection
+GBR,United Kingdom,2026,1.53,projection
+GBR,United Kingdom,2027,1.53,projection
+GBR,United Kingdom,2028,1.53,projection
+GBR,United Kingdom,2029,1.52,projection
+GBR,United Kingdom,2030,1.52,projection
+GBR,United Kingdom,2031,1.52,projection
+GBR,United Kingdom,2032,1.53,projection
+GBR,United Kingdom,2033,1.53,projection
+GBR,United Kingdom,2034,1.53,projection
+GBR,United Kingdom,2035,1.53,projection
+GBR,United Kingdom,2036,1.53,projection
+GBR,United Kingdom,2037,1.53,projection
+GBR,United Kingdom,2038,1.53,projection
+GBR,United Kingdom,2039,1.53,projection
+GBR,United Kingdom,2040,1.53,projection
+GBR,United Kingdom,2041,1.54,projection
+GBR,United Kingdom,2042,1.54,projection
+GBR,United Kingdom,2043,1.54,projection
+GBR,United Kingdom,2044,1.54,projection
+GBR,United Kingdom,2045,1.54,projection
+GBR,United Kingdom,2046,1.54,projection
+GBR,United Kingdom,2047,1.54,projection
+GBR,United Kingdom,2048,1.54,projection
+GBR,United Kingdom,2049,1.55,projection
+GBR,United Kingdom,2050,1.55,projection
+GBR,United Kingdom,2060,1.56,projection
+GBR,United Kingdom,2070,1.57,projection
+GBR,United Kingdom,2080,1.58,projection
+GBR,United Kingdom,2090,1.59,projection
+GBR,United Kingdom,2100,1.6,projection
+IND,India,1950,5.73,estimate
+IND,India,1951,5.77,estimate
+IND,India,1952,5.82,estimate
+IND,India,1953,5.87,estimate
+IND,India,1954,5.91,estimate
+IND,India,1955,5.91,estimate
+IND,India,1956,5.91,estimate
+IND,India,1957,5.91,estimate
+IND,India,1958,5.9,estimate
+IND,India,1959,5.89,estimate
+IND,India,1960,5.92,estimate
+IND,India,1961,5.94,estimate
+IND,India,1962,5.95,estimate
+IND,India,1963,5.97,estimate
+IND,India,1964,5.98,estimate
+IND,India,1965,5.94,estimate
+IND,India,1966,5.88,estimate
+IND,India,1967,5.82,estimate
+IND,India,1968,5.76,estimate
+IND,India,1969,5.68,estimate
+IND,India,1970,5.62,estimate
+IND,India,1971,5.56,estimate
+IND,India,1972,5.48,estimate
+IND,India,1973,5.4,estimate
+IND,India,1974,5.32,estimate
+IND,India,1975,5.19,estimate
+IND,India,1976,5.13,estimate
+IND,India,1977,5.01,estimate
+IND,India,1978,4.89,estimate
+IND,India,1979,4.81,estimate
+IND,India,1980,4.78,estimate
+IND,India,1981,4.7,estimate
+IND,India,1982,4.62,estimate
+IND,India,1983,4.57,estimate
+IND,India,1984,4.52,estimate
+IND,India,1985,4.43,estimate
+IND,India,1986,4.4,estimate
+IND,India,1987,4.31,estimate
+IND,India,1988,4.22,estimate
+IND,India,1989,4.13,estimate
+IND,India,1990,4.04,estimate
+IND,India,1991,3.96,estimate
+IND,India,1992,3.88,estimate
+IND,India,1993,3.8,estimate
+IND,India,1994,3.72,estimate
+IND,India,1995,3.65,estimate
+IND,India,1996,3.58,estimate
+IND,India,1997,3.51,estimate
+IND,India,1998,3.45,estimate
+IND,India,1999,3.38,estimate
+IND,India,2000,3.35,estimate
+IND,India,2001,3.3,estimate
+IND,India,2002,3.22,estimate
+IND,India,2003,3.12,estimate
+IND,India,2004,3.05,estimate
+IND,India,2005,2.96,estimate
+IND,India,2006,2.87,estimate
+IND,India,2007,2.78,estimate
+IND,India,2008,2.71,estimate
+IND,India,2009,2.67,estimate
+IND,India,2010,2.6,estimate
+IND,India,2011,2.53,estimate
+IND,India,2012,2.47,estimate
+IND,India,2013,2.4,estimate
+IND,India,2014,2.29,estimate
+IND,India,2015,2.29,estimate
+IND,India,2016,2.28,estimate
+IND,India,2017,2.19,estimate
+IND,India,2018,2.18,estimate
+IND,India,2019,2.12,estimate
+IND,India,2020,2.05,estimate
+IND,India,2021,2.01,estimate
+IND,India,2022,1.99,estimate
+IND,India,2023,1.98,estimate
+IND,India,2024,1.96,projection
+IND,India,2025,1.94,projection
+IND,India,2026,1.93,projection
+IND,India,2027,1.92,projection
+IND,India,2028,1.9,projection
+IND,India,2029,1.89,projection
+IND,India,2030,1.88,projection
+IND,India,2031,1.87,projection
+IND,India,2032,1.86,projection
+IND,India,2033,1.85,projection
+IND,India,2034,1.84,projection
+IND,India,2035,1.84,projection
+IND,India,2036,1.83,projection
+IND,India,2037,1.82,projection
+IND,India,2038,1.81,projection
+IND,India,2039,1.81,projection
+IND,India,2040,1.8,projection
+IND,India,2041,1.8,projection
+IND,India,2042,1.79,projection
+IND,India,2043,1.79,projection
+IND,India,2044,1.78,projection
+IND,India,2045,1.78,projection
+IND,India,2046,1.78,projection
+IND,India,2047,1.77,projection
+IND,India,2048,1.77,projection
+IND,India,2049,1.77,projection
+IND,India,2050,1.76,projection
+IND,India,2060,1.73,projection
+IND,India,2070,1.72,projection
+IND,India,2080,1.71,projection
+IND,India,2090,1.7,projection
+IND,India,2100,1.69,projection
+USA,United States,1950,3.09,estimate
+USA,United States,1951,3.2,estimate
+USA,United States,1952,3.29,estimate
+USA,United States,1953,3.36,estimate
+USA,United States,1954,3.48,estimate
+USA,United States,1955,3.52,estimate
+USA,United States,1956,3.62,estimate
+USA,United States,1957,3.7,estimate
+USA,United States,1958,3.75,estimate
+USA,United States,1959,3.75,estimate
+USA,United States,1960,3.73,estimate
+USA,United States,1961,3.69,estimate
+USA,United States,1962,3.53,estimate
+USA,United States,1963,3.39,estimate
+USA,United States,1964,3.26,estimate
+USA,United States,1965,2.98,estimate
+USA,United States,1966,2.77,estimate
+USA,United States,1967,2.6,estimate
+USA,United States,1968,2.51,estimate
+USA,United States,1969,2.5,estimate
+USA,United States,1970,2.51,estimate
+USA,United States,1971,2.32,estimate
+USA,United States,1972,2.06,estimate
+USA,United States,1973,1.92,estimate
+USA,United States,1974,1.87,estimate
+USA,United States,1975,1.81,estimate
+USA,United States,1976,1.79,estimate
+USA,United States,1977,1.83,estimate
+USA,United States,1978,1.8,estimate
+USA,United States,1979,1.84,estimate
+USA,United States,1980,1.86,estimate
+USA,United States,1981,1.85,estimate
+USA,United States,1982,1.86,estimate
+USA,United States,1983,1.83,estimate
+USA,United States,1984,1.83,estimate
+USA,United States,1985,1.85,estimate
+USA,United States,1986,1.85,estimate
+USA,United States,1987,1.89,estimate
+USA,United States,1988,1.94,estimate
+USA,United States,1989,2.01,estimate
+USA,United States,1990,2.07,estimate
+USA,United States,1991,2.06,estimate
+USA,United States,1992,2.04,estimate
+USA,United States,1993,2.01,estimate
+USA,United States,1994,1.99,estimate
+USA,United States,1995,1.96,estimate
+USA,United States,1996,1.96,estimate
+USA,United States,1997,1.96,estimate
+USA,United States,1998,1.98,estimate
+USA,United States,1999,1.99,estimate
+USA,United States,2000,2.03,estimate
+USA,United States,2001,2.01,estimate
+USA,United States,2002,2.0,estimate
+USA,United States,2003,2.02,estimate
+USA,United States,2004,2.03,estimate
+USA,United States,2005,2.04,estimate
+USA,United States,2006,2.09,estimate
+USA,United States,2007,2.1,estimate
+USA,United States,2008,2.05,estimate
+USA,United States,2009,1.99,estimate
+USA,United States,2010,1.92,estimate
+USA,United States,2011,1.88,estimate
+USA,United States,2012,1.86,estimate
+USA,United States,2013,1.84,estimate
+USA,United States,2014,1.85,estimate
+USA,United States,2015,1.83,estimate
+USA,United States,2016,1.8,estimate
+USA,United States,2017,1.75,estimate
+USA,United States,2018,1.71,estimate
+USA,United States,2019,1.68,estimate
+USA,United States,2020,1.62,estimate
+USA,United States,2021,1.63,estimate
+USA,United States,2022,1.66,estimate
+USA,United States,2023,1.62,estimate
+USA,United States,2024,1.62,projection
+USA,United States,2025,1.62,projection
+USA,United States,2026,1.62,projection
+USA,United States,2027,1.62,projection
+USA,United States,2028,1.63,projection
+USA,United States,2029,1.63,projection
+USA,United States,2030,1.63,projection
+USA,United States,2031,1.63,projection
+USA,United States,2032,1.63,projection
+USA,United States,2033,1.63,projection
+USA,United States,2034,1.63,projection
+USA,United States,2035,1.63,projection
+USA,United States,2036,1.64,projection
+USA,United States,2037,1.63,projection
+USA,United States,2038,1.64,projection
+USA,United States,2039,1.64,projection
+USA,United States,2040,1.64,projection
+USA,United States,2041,1.64,projection
+USA,United States,2042,1.64,projection
+USA,United States,2043,1.64,projection
+USA,United States,2044,1.64,projection
+USA,United States,2045,1.64,projection
+USA,United States,2046,1.64,projection
+USA,United States,2047,1.64,projection
+USA,United States,2048,1.64,projection
+USA,United States,2049,1.64,projection
+USA,United States,2050,1.64,projection
+USA,United States,2060,1.64,projection
+USA,United States,2070,1.64,projection
+USA,United States,2080,1.65,projection
+USA,United States,2090,1.65,projection
+USA,United States,2100,1.65,projection
+KOR,South Korea,1950,6.06,estimate
+KOR,South Korea,1951,6.09,estimate
+KOR,South Korea,1952,6.12,estimate
+KOR,South Korea,1953,6.17,estimate
+KOR,South Korea,1954,6.17,estimate
+KOR,South Korea,1955,6.17,estimate
+KOR,South Korea,1956,6.18,estimate
+KOR,South Korea,1957,6.18,estimate
+KOR,South Korea,1958,6.15,estimate
+KOR,South Korea,1959,6.1,estimate
+KOR,South Korea,1960,5.99,estimate
+KOR,South Korea,1961,5.8,estimate
+KOR,South Korea,1962,5.56,estimate
+KOR,South Korea,1963,5.33,estimate
+KOR,South Korea,1964,5.07,estimate
+KOR,South Korea,1965,4.89,estimate
+KOR,South Korea,1966,4.78,estimate
+KOR,South Korea,1967,4.61,estimate
+KOR,South Korea,1968,4.51,estimate
+KOR,South Korea,1969,4.45,estimate
+KOR,South Korea,1970,4.46,estimate
+KOR,South Korea,1971,4.26,estimate
+KOR,South Korea,1972,4.02,estimate
+KOR,South Korea,1973,3.8,estimate
+KOR,South Korea,1974,3.56,estimate
+KOR,South Korea,1975,3.31,estimate
+KOR,South Korea,1976,3.12,estimate
+KOR,South Korea,1977,2.95,estimate
+KOR,South Korea,1978,2.7,estimate
+KOR,South Korea,1979,2.75,estimate
+KOR,South Korea,1980,2.73,estimate
+KOR,South Korea,1981,2.67,estimate
+KOR,South Korea,1982,2.43,estimate
+KOR,South Korea,1983,2.1,estimate
+KOR,South Korea,1984,1.83,estimate
+KOR,South Korea,1985,1.71,estimate
+KOR,South Korea,1986,1.62,estimate
+KOR,South Korea,1987,1.57,estimate
+KOR,South Korea,1988,1.56,estimate
+KOR,South Korea,1989,1.56,estimate
+KOR,South Korea,1990,1.6,estimate
+KOR,South Korea,1991,1.7,estimate
+KOR,South Korea,1992,1.74,estimate
+KOR,South Korea,1993,1.68,estimate
+KOR,South Korea,1994,1.67,estimate
+KOR,South Korea,1995,1.65,estimate
+KOR,South Korea,1996,1.6,estimate
+KOR,South Korea,1997,1.56,estimate
+KOR,South Korea,1998,1.5,estimate
+KOR,South Korea,1999,1.47,estimate
+KOR,South Korea,2000,1.47,estimate
+KOR,South Korea,2001,1.34,estimate
+KOR,South Korea,2002,1.23,estimate
+KOR,South Korea,2003,1.2,estimate
+KOR,South Korea,2004,1.16,estimate
+KOR,South Korea,2005,1.12,estimate
+KOR,South Korea,2006,1.14,estimate
+KOR,South Korea,2007,1.22,estimate
+KOR,South Korea,2008,1.19,estimate
+KOR,South Korea,2009,1.18,estimate
+KOR,South Korea,2010,1.23,estimate
+KOR,South Korea,2011,1.26,estimate
+KOR,South Korea,2012,1.27,estimate
+KOR,South Korea,2013,1.21,estimate
+KOR,South Korea,2014,1.2,estimate
+KOR,South Korea,2015,1.2,estimate
+KOR,South Korea,2016,1.14,estimate
+KOR,South Korea,2017,1.04,estimate
+KOR,South Korea,2018,0.95,estimate
+KOR,South Korea,2019,0.88,estimate
+KOR,South Korea,2020,0.81,estimate
+KOR,South Korea,2021,0.78,estimate
+KOR,South Korea,2022,0.78,estimate
+KOR,South Korea,2023,0.72,estimate
+KOR,South Korea,2024,0.73,projection
+KOR,South Korea,2025,0.75,projection
+KOR,South Korea,2026,0.76,projection
+KOR,South Korea,2027,0.78,projection
+KOR,South Korea,2028,0.79,projection
+KOR,South Korea,2029,0.8,projection
+KOR,South Korea,2030,0.81,projection
+KOR,South Korea,2031,0.83,projection
+KOR,South Korea,2032,0.84,projection
+KOR,South Korea,2033,0.85,projection
+KOR,South Korea,2034,0.86,projection
+KOR,South Korea,2035,0.88,projection
+KOR,South Korea,2036,0.89,projection
+KOR,South Korea,2037,0.9,projection
+KOR,South Korea,2038,0.91,projection
+KOR,South Korea,2039,0.92,projection
+KOR,South Korea,2040,0.93,projection
+KOR,South Korea,2041,0.94,projection
+KOR,South Korea,2042,0.95,projection
+KOR,South Korea,2043,0.96,projection
+KOR,South Korea,2044,0.97,projection
+KOR,South Korea,2045,0.98,projection
+KOR,South Korea,2046,0.99,projection
+KOR,South Korea,2047,1.0,projection
+KOR,South Korea,2048,1.01,projection
+KOR,South Korea,2049,1.02,projection
+KOR,South Korea,2050,1.03,projection
+KOR,South Korea,2060,1.1,projection
+KOR,South Korea,2070,1.16,projection
+KOR,South Korea,2080,1.21,projection
+KOR,South Korea,2090,1.26,projection
+KOR,South Korea,2100,1.3,projection
+JPN,Japan,1950,3.62,estimate
+JPN,Japan,1951,3.22,estimate
+JPN,Japan,1952,2.95,estimate
+JPN,Japan,1953,2.67,estimate
+JPN,Japan,1954,2.47,estimate
+JPN,Japan,1955,2.35,estimate
+JPN,Japan,1956,2.21,estimate
+JPN,Japan,1957,2.04,estimate
+JPN,Japan,1958,2.1,estimate
+JPN,Japan,1959,2.03,estimate
+JPN,Japan,1960,1.98,estimate
+JPN,Japan,1961,1.93,estimate
+JPN,Japan,1962,1.93,estimate
+JPN,Japan,1963,1.95,estimate
+JPN,Japan,1964,2.0,estimate
+JPN,Japan,1965,2.09,estimate
+JPN,Japan,1966,1.63,estimate
+JPN,Japan,1967,2.16,estimate
+JPN,Japan,1968,2.06,estimate
+JPN,Japan,1969,2.03,estimate
+JPN,Japan,1970,2.04,estimate
+JPN,Japan,1971,2.09,estimate
+JPN,Japan,1972,2.11,estimate
+JPN,Japan,1973,2.15,estimate
+JPN,Japan,1974,2.07,estimate
+JPN,Japan,1975,1.92,estimate
+JPN,Japan,1976,1.84,estimate
+JPN,Japan,1977,1.79,estimate
+JPN,Japan,1978,1.79,estimate
+JPN,Japan,1979,1.77,estimate
+JPN,Japan,1980,1.74,estimate
+JPN,Japan,1981,1.72,estimate
+JPN,Japan,1982,1.74,estimate
+JPN,Japan,1983,1.77,estimate
+JPN,Japan,1984,1.78,estimate
+JPN,Japan,1985,1.74,estimate
+JPN,Japan,1986,1.7,estimate
+JPN,Japan,1987,1.67,estimate
+JPN,Japan,1988,1.63,estimate
+JPN,Japan,1989,1.55,estimate
+JPN,Japan,1990,1.51,estimate
+JPN,Japan,1991,1.5,estimate
+JPN,Japan,1992,1.48,estimate
+JPN,Japan,1993,1.44,estimate
+JPN,Japan,1994,1.47,estimate
+JPN,Japan,1995,1.41,estimate
+JPN,Japan,1996,1.4,estimate
+JPN,Japan,1997,1.38,estimate
+JPN,Japan,1998,1.37,estimate
+JPN,Japan,1999,1.34,estimate
+JPN,Japan,2000,1.35,estimate
+JPN,Japan,2001,1.32,estimate
+JPN,Japan,2002,1.31,estimate
+JPN,Japan,2003,1.29,estimate
+JPN,Japan,2004,1.28,estimate
+JPN,Japan,2005,1.25,estimate
+JPN,Japan,2006,1.28,estimate
+JPN,Japan,2007,1.3,estimate
+JPN,Japan,2008,1.33,estimate
+JPN,Japan,2009,1.33,estimate
+JPN,Japan,2010,1.36,estimate
+JPN,Japan,2011,1.36,estimate
+JPN,Japan,2012,1.38,estimate
+JPN,Japan,2013,1.39,estimate
+JPN,Japan,2014,1.39,estimate
+JPN,Japan,2015,1.42,estimate
+JPN,Japan,2016,1.41,estimate
+JPN,Japan,2017,1.39,estimate
+JPN,Japan,2018,1.37,estimate
+JPN,Japan,2019,1.32,estimate
+JPN,Japan,2020,1.3,estimate
+JPN,Japan,2021,1.27,estimate
+JPN,Japan,2022,1.26,estimate
+JPN,Japan,2023,1.21,estimate
+JPN,Japan,2024,1.22,projection
+JPN,Japan,2025,1.23,projection
+JPN,Japan,2026,1.23,projection
+JPN,Japan,2027,1.24,projection
+JPN,Japan,2028,1.25,projection
+JPN,Japan,2029,1.25,projection
+JPN,Japan,2030,1.26,projection
+JPN,Japan,2031,1.27,projection
+JPN,Japan,2032,1.27,projection
+JPN,Japan,2033,1.28,projection
+JPN,Japan,2034,1.28,projection
+JPN,Japan,2035,1.29,projection
+JPN,Japan,2036,1.29,projection
+JPN,Japan,2037,1.3,projection
+JPN,Japan,2038,1.31,projection
+JPN,Japan,2039,1.31,projection
+JPN,Japan,2040,1.31,projection
+JPN,Japan,2041,1.31,projection
+JPN,Japan,2042,1.32,projection
+JPN,Japan,2043,1.32,projection
+JPN,Japan,2044,1.32,projection
+JPN,Japan,2045,1.33,projection
+JPN,Japan,2046,1.33,projection
+JPN,Japan,2047,1.34,projection
+JPN,Japan,2048,1.34,projection
+JPN,Japan,2049,1.35,projection
+JPN,Japan,2050,1.35,projection
+JPN,Japan,2060,1.38,projection
+JPN,Japan,2070,1.42,projection
+JPN,Japan,2080,1.44,projection
+JPN,Japan,2090,1.46,projection
+JPN,Japan,2100,1.47,projection
+NGA,Nigeria,1950,6.42,estimate
+NGA,Nigeria,1951,6.41,estimate
+NGA,Nigeria,1952,6.39,estimate
+NGA,Nigeria,1953,6.4,estimate
+NGA,Nigeria,1954,6.4,estimate
+NGA,Nigeria,1955,6.4,estimate
+NGA,Nigeria,1956,6.41,estimate
+NGA,Nigeria,1957,6.4,estimate
+NGA,Nigeria,1958,6.39,estimate
+NGA,Nigeria,1959,6.37,estimate
+NGA,Nigeria,1960,6.36,estimate
+NGA,Nigeria,1961,6.35,estimate
+NGA,Nigeria,1962,6.36,estimate
+NGA,Nigeria,1963,6.35,estimate
+NGA,Nigeria,1964,6.36,estimate
+NGA,Nigeria,1965,6.37,estimate
+NGA,Nigeria,1966,6.39,estimate
+NGA,Nigeria,1967,6.4,estimate
+NGA,Nigeria,1968,6.42,estimate
+NGA,Nigeria,1969,6.44,estimate
+NGA,Nigeria,1970,6.47,estimate
+NGA,Nigeria,1971,6.53,estimate
+NGA,Nigeria,1972,6.58,estimate
+NGA,Nigeria,1973,6.63,estimate
+NGA,Nigeria,1974,6.7,estimate
+NGA,Nigeria,1975,6.77,estimate
+NGA,Nigeria,1976,6.81,estimate
+NGA,Nigeria,1977,6.86,estimate
+NGA,Nigeria,1978,6.92,estimate
+NGA,Nigeria,1979,6.89,estimate
+NGA,Nigeria,1980,6.85,estimate
+NGA,Nigeria,1981,6.82,estimate
+NGA,Nigeria,1982,6.8,estimate
+NGA,Nigeria,1983,6.77,estimate
+NGA,Nigeria,1984,6.7,estimate
+NGA,Nigeria,1985,6.62,estimate
+NGA,Nigeria,1986,6.56,estimate
+NGA,Nigeria,1987,6.5,estimate
+NGA,Nigeria,1988,6.5,estimate
+NGA,Nigeria,1989,6.49,estimate
+NGA,Nigeria,1990,6.46,estimate
+NGA,Nigeria,1991,6.43,estimate
+NGA,Nigeria,1992,6.39,estimate
+NGA,Nigeria,1993,6.35,estimate
+NGA,Nigeria,1994,6.32,estimate
+NGA,Nigeria,1995,6.27,estimate
+NGA,Nigeria,1996,6.22,estimate
+NGA,Nigeria,1997,6.14,estimate
+NGA,Nigeria,1998,6.07,estimate
+NGA,Nigeria,1999,6.08,estimate
+NGA,Nigeria,2000,6.12,estimate
+NGA,Nigeria,2001,6.13,estimate
+NGA,Nigeria,2002,6.12,estimate
+NGA,Nigeria,2003,6.1,estimate
+NGA,Nigeria,2004,6.09,estimate
+NGA,Nigeria,2005,6.06,estimate
+NGA,Nigeria,2006,6.05,estimate
+NGA,Nigeria,2007,6.03,estimate
+NGA,Nigeria,2008,6.02,estimate
+NGA,Nigeria,2009,5.99,estimate
+NGA,Nigeria,2010,5.95,estimate
+NGA,Nigeria,2011,5.89,estimate
+NGA,Nigeria,2012,5.8,estimate
+NGA,Nigeria,2013,5.69,estimate
+NGA,Nigeria,2014,5.62,estimate
+NGA,Nigeria,2015,5.5,estimate
+NGA,Nigeria,2016,5.34,estimate
+NGA,Nigeria,2017,5.18,estimate
+NGA,Nigeria,2018,5.02,estimate
+NGA,Nigeria,2019,4.86,estimate
+NGA,Nigeria,2020,4.7,estimate
+NGA,Nigeria,2021,4.64,estimate
+NGA,Nigeria,2022,4.55,estimate
+NGA,Nigeria,2023,4.48,estimate
+NGA,Nigeria,2024,4.38,projection
+NGA,Nigeria,2025,4.3,projection
+NGA,Nigeria,2026,4.2,projection
+NGA,Nigeria,2027,4.1,projection
+NGA,Nigeria,2028,4.01,projection
+NGA,Nigeria,2029,3.92,projection
+NGA,Nigeria,2030,3.82,projection
+NGA,Nigeria,2031,3.73,projection
+NGA,Nigeria,2032,3.65,projection
+NGA,Nigeria,2033,3.56,projection
+NGA,Nigeria,2034,3.48,projection
+NGA,Nigeria,2035,3.41,projection
+NGA,Nigeria,2036,3.34,projection
+NGA,Nigeria,2037,3.27,projection
+NGA,Nigeria,2038,3.21,projection
+NGA,Nigeria,2039,3.16,projection
+NGA,Nigeria,2040,3.1,projection
+NGA,Nigeria,2041,3.04,projection
+NGA,Nigeria,2042,2.99,projection
+NGA,Nigeria,2043,2.94,projection
+NGA,Nigeria,2044,2.89,projection
+NGA,Nigeria,2045,2.85,projection
+NGA,Nigeria,2046,2.8,projection
+NGA,Nigeria,2047,2.76,projection
+NGA,Nigeria,2048,2.72,projection
+NGA,Nigeria,2049,2.69,projection
+NGA,Nigeria,2050,2.66,projection
+NGA,Nigeria,2060,2.39,projection
+NGA,Nigeria,2070,2.2,projection
+NGA,Nigeria,2080,2.07,projection
+NGA,Nigeria,2090,1.98,projection
+NGA,Nigeria,2100,1.91,projection
+CHN,China,1950,5.81,estimate
+CHN,China,1951,5.7,estimate
+CHN,China,1952,6.47,estimate
+CHN,China,1953,6.04,estimate
+CHN,China,1954,6.28,estimate
+CHN,China,1955,6.26,estimate
+CHN,China,1956,5.85,estimate
+CHN,China,1957,6.42,estimate
+CHN,China,1958,5.7,estimate
+CHN,China,1959,4.72,estimate
+CHN,China,1960,4.45,estimate
+CHN,China,1961,3.86,estimate
+CHN,China,1962,6.08,estimate
+CHN,China,1963,7.51,estimate
+CHN,China,1964,6.67,estimate
+CHN,China,1965,6.6,estimate
+CHN,China,1966,6.31,estimate
+CHN,China,1967,5.81,estimate
+CHN,China,1968,6.51,estimate
+CHN,China,1969,6.18,estimate
+CHN,China,1970,6.08,estimate
+CHN,China,1971,5.52,estimate
+CHN,China,1972,5.11,estimate
+CHN,China,1973,4.73,estimate
+CHN,China,1974,4.17,estimate
+CHN,China,1975,3.57,estimate
+CHN,China,1976,3.24,estimate
+CHN,China,1977,2.84,estimate
+CHN,China,1978,2.72,estimate
+CHN,China,1979,2.74,estimate
+CHN,China,1980,2.74,estimate
+CHN,China,1981,2.79,estimate
+CHN,China,1982,2.97,estimate
+CHN,China,1983,2.56,estimate
+CHN,China,1984,2.61,estimate
+CHN,China,1985,2.63,estimate
+CHN,China,1986,2.72,estimate
+CHN,China,1987,2.76,estimate
+CHN,China,1988,2.54,estimate
+CHN,China,1989,2.52,estimate
+CHN,China,1990,2.51,estimate
+CHN,China,1991,1.93,estimate
+CHN,China,1992,1.78,estimate
+CHN,China,1993,1.69,estimate
+CHN,China,1994,1.63,estimate
+CHN,China,1995,1.59,estimate
+CHN,China,1996,1.55,estimate
+CHN,China,1997,1.53,estimate
+CHN,China,1998,1.52,estimate
+CHN,China,1999,1.53,estimate
+CHN,China,2000,1.63,estimate
+CHN,China,2001,1.56,estimate
+CHN,China,2002,1.57,estimate
+CHN,China,2003,1.57,estimate
+CHN,China,2004,1.6,estimate
+CHN,China,2005,1.62,estimate
+CHN,China,2006,1.64,estimate
+CHN,China,2007,1.67,estimate
+CHN,China,2008,1.7,estimate
+CHN,China,2009,1.71,estimate
+CHN,China,2010,1.69,estimate
+CHN,China,2011,1.67,estimate
+CHN,China,2012,1.8,estimate
+CHN,China,2013,1.71,estimate
+CHN,China,2014,1.77,estimate
+CHN,China,2015,1.67,estimate
+CHN,China,2016,1.77,estimate
+CHN,China,2017,1.8,estimate
+CHN,China,2018,1.54,estimate
+CHN,China,2019,1.5,estimate
+CHN,China,2020,1.24,estimate
+CHN,China,2021,1.12,estimate
+CHN,China,2022,1.03,estimate
+CHN,China,2023,1.0,estimate
+CHN,China,2024,1.01,projection
+CHN,China,2025,1.02,projection
+CHN,China,2026,1.03,projection
+CHN,China,2027,1.04,projection
+CHN,China,2028,1.05,projection
+CHN,China,2029,1.05,projection
+CHN,China,2030,1.06,projection
+CHN,China,2031,1.07,projection
+CHN,China,2032,1.08,projection
+CHN,China,2033,1.08,projection
+CHN,China,2034,1.09,projection
+CHN,China,2035,1.1,projection
+CHN,China,2036,1.1,projection
+CHN,China,2037,1.11,projection
+CHN,China,2038,1.12,projection
+CHN,China,2039,1.13,projection
+CHN,China,2040,1.13,projection
+CHN,China,2041,1.13,projection
+CHN,China,2042,1.14,projection
+CHN,China,2043,1.15,projection
+CHN,China,2044,1.15,projection
+CHN,China,2045,1.16,projection
+CHN,China,2046,1.16,projection
+CHN,China,2047,1.17,projection
+CHN,China,2048,1.17,projection
+CHN,China,2049,1.18,projection
+CHN,China,2050,1.18,projection
+CHN,China,2060,1.23,projection
+CHN,China,2070,1.27,projection
+CHN,China,2080,1.29,projection
+CHN,China,2090,1.32,projection
+CHN,China,2100,1.35,projection
