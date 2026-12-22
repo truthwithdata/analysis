@@ -1,0 +1,94 @@
+{
+ "cpi_release": "16-12-2026",
+ "ppi_release": "16-12-2026",
+ "awe_release": "15-12-2026",
+ "eurostat_updated": "2026-12-17T11:00:00+0100",
+ "latest_month": "2026-11",
+ "base_month": "2021-01",
+ "food_index_latest": 145.1,
+ "food_index_base": 103.4,
+ "food_change_since_base_pct": 40.3,
+ "all_items_change_since_base_pct": 32.6,
+ "food_annual_rate_latest": 1.5,
+ "all_items_annual_rate_latest": 3.6,
+ "food_annual_rate_peak": 19.1,
+ "food_annual_rate_peak_month": "2023-03",
+ "food_change_since_rate_peak_pct": 11.7,
+ "food_change_2019_to_base_pct": 0.8,
+ "months_since_base": 70,
+ "months_food_prices_fell": 14,
+ "food_index_ever_below_previous_peak": true,
+ "food_index_at_record_latest": true,
+ "awe_month": "2026-10",
+ "awe_base": 570.0,
+ "awe_latest": 762.0,
+ "pay_change_since_base_pct": 33.7,
+ "food_change_to_awe_month_pct": 39.8,
+ "pay_in_food_terms_change_pct": -4.4,
+ "pay_in_all_items_terms_change_pct": 0.6,
+ "items_total": 49,
+ "items_up_more_than_food_avg": 28,
+ "items_up_more_than_pay": 39,
+ "items_below_jan_2021": 0,
+ "items_below_jan_2021_names": [],
+ "items_down_5pct_or_more_from_peak": 10,
+ "items_at_peak_latest": 10,
+ "items_fell_last_12m": 15,
+ "top5": [
+  [
+   "Olive oil",
+   125.2
+  ],
+  [
+   "Offal",
+   82.1
+  ],
+  [
+   "Bottled water",
+   71.8
+  ],
+  [
+   "Sugar",
+   67.1
+  ],
+  [
+   "Other foods",
+   65.1
+  ]
+ ],
+ "bottom5": [
+  [
+   "Bacon, ham & cured meat",
+   18.2
+  ],
+  [
+   "Rice",
+   16.4
+  ],
+  [
+   "Frozen seafood",
+   15.7
+  ],
+  [
+   "Chips & other potato products",
+   12.8
+  ],
+  [
+   "Pizza & quiche",
+   11.5
+  ]
+ ],
+ "inputs_change_pct": 38.3,
+ "factory_gate_change_pct": 32.5,
+ "food_change_to_ppi_month_pct": 40.3,
+ "ppi_month": "2026-11",
+ "inputs_peak_month": "2026-11",
+ "factory_gate_peak_month": "2025-08",
+ "inputs_change_from_peak_pct": 0.0,
+ "eu27_change_pct": 37.0,
+ "eu27_month": "2026-11",
+ "us_change_pct": 28.3,
+ "us_month": "2026-11",
+ "shop_100_now": 140.33,
+ "extra_per_year_on_100_week": 2097
+}
