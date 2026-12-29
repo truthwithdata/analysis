@@ -1,0 +1,30 @@
+{
+  "assumptions": "Rating = mean of star ratings, shown to one decimal rounded half up. Exact arithmetic.",
+  "five_stars_to_undo_one_1_star": {
+    "4.0": 3,
+    "4.1": 4,
+    "4.2": 4,
+    "4.3": 5,
+    "4.4": 6,
+    "4.5": 7,
+    "4.6": 9,
+    "4.7": 13,
+    "4.8": 19,
+    "4.9": 39
+  },
+  "one_1_star_drop_from_4_6": {
+    "at_40_reviews": 0.088,
+    "at_400_reviews": 0.009,
+    "shown_at_40": 4.5,
+    "shown_at_400": 4.6
+  },
+  "climb_4_2_to_4_5_true_average": {
+    "at_40_reviews": 24,
+    "at_400_reviews": 240
+  },
+  "climb_4_2_to_shown_4_5": {
+    "at_40_reviews": 19,
+    "at_400_reviews": 182
+  },
+  "new_review_average_needs_growth_of": "new reviews >= 2/9 (about 22%) of the starting count before the implied average of the new reviews is good to +/-0.5 stars in the worst case"
+}
